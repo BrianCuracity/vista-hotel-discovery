@@ -1,0 +1,473 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Curacity | Publisher matching v1 proposal</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f8f8fc;color:#161626;font:16px/1.65 Arial,Helvetica,sans-serif}header{background:#fff;border-bottom:1px solid #dedee8;padding:22px max(24px,calc((100vw - 1280px)/2));display:flex;justify-content:space-between;gap:24px;align-items:center}.brand{font-size:23px;font-weight:700;letter-spacing:-1px}.brand span{font-size:14px;letter-spacing:2px;color:#4848ff;margin-left:10px}.label{color:#3535b7;font-size:14px;font-weight:700}main{max-width:1328px;padding:40px 24px 80px;margin:auto}article{background:#fff;padding:40px;border:1px solid #dedee8;border-radius:16px}h1{font-size:40px;letter-spacing:-1px;line-height:1.15;max-width:850px;margin:0 0 25px}h2{font-size:26px;line-height:1.3;margin:52px 0 20px;border-top:1px solid #e3e3ed;padding-top:30px}h3{font-size:20px;margin-top:32px}p,li{max-width:1050px}li{margin:10px 0}a{color:#3838bb}code{background:#f0f0ff;border-radius:4px;padding:2px 5px;font-size:14px;overflow-wrap:anywhere}table{border-collapse:collapse;min-width:850px;width:100%;font-size:15px;line-height:1.5}th,td{padding:15px 17px;border:1px solid #dedee8;vertical-align:top;text-align:left}th{background:#eeeeff;color:#242461}tbody tr:nth-child(even){background:#fafaff}.table-scroll{overflow-x:auto;margin:24px 0;border-radius:8px}pre{font-size:14px;background:#f3f3ff;padding:24px;overflow:auto;line-height:1.5}summary{cursor:pointer;font-weight:700;color:#3535b7}footer{padding-top:25px;color:#55556b;font-size:14px}@media(max-width:650px){header{padding:18px 20px;align-items:flex-start}.brand{font-size:21px}.brand span{display:block;margin:0}.label{max-width:155px;text-align:right}main{padding:24px 12px}article{padding:24px 18px}h1{font-size:30px}h2{font-size:24px}ol,ul{padding-left:24px}}@media print{body{background:white}header{padding:0 0 18px}main,article{padding:0;border:0}.table-scroll{overflow:visible}table{min-width:0;font-size:10px}th,td{padding:6px}h2{break-after:avoid}details{display:block}pre{white-space:pre-wrap;font-size:9px}a{color:inherit}}</style></head><body><header><div class="brand">Curacity<span>VISTA</span></div><div class="label">DRAFT PROPOSAL<br>Fictional preferences · Not enabled</div></header><main><article><h1 id="section-1">Publisher matching v1 — proposal for review</h1><p><strong>Status: DRAFT, NOT APPROVED. Prepared 7 December 2026.</strong></p><p>This is a proposal and fictional sample data, not an enabled algorithm. All seven preference profiles, coverage examples and demo classifications below are <strong>fictional</strong>, including preferences attributed to Luxury Columnist. They do not assert any publisher&#x27;s actual editorial policy or any hotel&#x27;s official class.</p><h2 id="section-2">1. Start with the existing hotel plan</h2><p>Take one hotel&#x27;s <strong>already-planned, active catalog topic</strong> and evaluate each publisher brand against it. Do not generate topics, add topics to the hotel, change annual allocations, choose release dates, change awards, change curated recipients, or assign an article. A catalog association alone is not permission to create a planned offer.</p><p>The proposed result is an advisory row: <strong>Recommend</strong>, <strong>Not eligible</strong>, or <strong>Needs review</strong>, with named reasons and evidence. There are no weights, match percentages, AI inferences, recommendation-lift calculations, or automatic recipient updates. Preserve the authored topic order; display brands alphabetically within each result group, not by invented fit strength.</p><p>Nothing in this document changes current application behavior. In particular, today&#x27;s portfolio “Eligible” means a recorded recipient match, not this proposed evaluation.</p><h2 id="section-3">2. What exists, and what must be supplied</h2><p>Inspected the local prototype and the checked-out Vista reference repository, not a live database or external integration. Schema support does not establish that records are populated, verified, or complete.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Input</th><th scope="col">Prototype evidence</th><th scope="col">Vista reference evidence</th><th scope="col">Gap before implementation</th></tr></thead><tbody><tr><td>Publisher identity</td><td><code>src/hotel-discovery/curatedOpportunities.ts</code>: seven brand IDs, names, summary focus and topic lists</td><td><code>packages/db/src/schema.ts</code>: organization tree, brand organizations and creator profiles per user/organization</td><td>Explicit prototype-brand to Vista-brand identity crosswalk; parent publisher group is not the cooldown key. Legacy preview publisher IDs are a different namespace.</td></tr><tr><td>Planned topics and recipients</td><td><code>hotelTopicPlanning.ts</code>: illustrative configurations and authored/sample suggestions. <code>planningOpportunities.ts</code>: slot-topic offers, recipients and release rules</td><td><code>schema.ts</code>: <code>topics</code>, <code>assetTopics</code>, <code>creatorTopics</code>; hotel priorities and creator topic interests</td><td>Existing associations are useful inputs, not proof of an annual planned offer or a brand&#x27;s approved focus preferences. Reconcile stable topic IDs, including prototype hyphens versus Vista taxonomy IDs/slugs.</td></tr><tr><td>Geography</td><td><code>catalog.ts</code> and <code>geography.ts</code>: hotel destination IDs and explicit ancestry, including cities, states, countries, territories and travel areas</td><td><code>schema.ts</code>: <code>places</code>, <code>creatorMarkets</code>; hotel <code>place_id</code> in dimensions, described in <code>openspec/specs/hotel-matching/spec.md</code></td><td>Brand-scoped worldwide/selected mode, verified hotel membership, and place-ID crosswalk. Vista&#x27;s creator-level empty-market-means-anywhere is not an approved brand default.</td></tr><tr><td>Hotel category / class</td><td><code>propertyReference.ts</code> leaves market class unverified for the four real reference properties; “Luxury hotel” or “Boutique hotel” presentation text is not classification</td><td><code>packages/core/src/hotel-matching.ts</code>: nullable competitive tiers <code>luxury</code>, <code>upscale</code>, <code>midscale</code>, property types, and a chainscale-to-tier helper; hotel dimensions support <code>tier</code></td><td>Provenance-bearing chainscale and an approved crosswalk to the screenshot&#x27;s five categories. The three tiers lose distinctions; they cannot reconstruct five categories.</td></tr><tr><td>Editorial preferences</td><td>Brand summaries and topic lists only; screenshot is UI vocabulary, not saved authoritative policy</td><td><code>creatorTiers</code>, <code>creatorMarkets</code>, <code>creatorTopics</code> describe creator preferences, not this complete brand contract</td><td>New brand-scoped category/focus/tone preferences, version/audit fields, repeat months, explicit all modes and review of “Other” text.</td></tr><tr><td>Published coverage</td><td><code>awardedActivationModel.ts</code>: brand ID, hotel via opportunity, URL, receipt time and optional <code>launchDate</code>; <code>contentModel.ts</code>: legacy <code>actualDate</code>, hotel arrays and delivery-only rows</td><td><code>schema.ts</code>: <code>hotelCoverage</code> has hotel asset ID, URL, source text, nullable timezone-aware <code>publishedAt</code>, separate <code>discoveredAt</code>; <code>hotelCoverageTopics</code> tags topics. <code>packages/db/src/hotel-coverage.ts</code> records/reads coverage</td><td>Verify original-date semantics and evidence; stable publishing-brand attribution is not supplied by <code>source</code> text. Explicit history completeness, reconciliation, and reviewed hotel links are needed. No complete brand-hotel cooldown ledger was established by this inspection.</td></tr><tr><td>Active commitments</td><td>Awards, legacy unfinished projects, slot reservations; <code>adminArticleProjection.ts</code> and <code>publisherPortfolioModel.ts</code> project them</td><td>Inspected matching/coverage structures are not proof of a unified commitment feed</td><td>Read-only, deduplicated brand-hotel commitment view, separate from published history.</td></tr></tbody></table></div><p>Vista paths above are relative to <code>.local/reference-repos/VistaWebApp/</code>; prototype paths after the first row are relative to <code>src/hotel-discovery/</code>. These are inspection references, not dependencies of the deliverable.</p><p><strong>Do not reuse misleading derived fields:</strong> <code>contentModel.ts</code>&#x27;s legacy history helper can label URL-delivery <code>recordedAt</code> as the history date; that is not an original publication date. <code>adminArticleProjection.ts</code> may choose one hotel from multi-hotel legacy work and mark delivery-only work published. Its <code>planningEligible</code> flag concerns allocation, not resolved coverage identity. Neither projection is an authoritative cooldown ledger. Vista <code>discoveredAt</code>, prototype Last content update, URL receipt, planned delivery, and award dates must never substitute for original publication.</p><h3 id="section-4">Classification is not a star rating or subscription tier</h3><ul><li><strong>Chainscale</strong> is a sourced market classification, such as Upper Upscale. Keep its original value, source and verification state.</li><li>The screenshot&#x27;s <strong>five editorial hotel categories</strong> are a proposed separate normalized field. Ultra-Luxury and Select-Service / Value are not universally standardized chainscale labels.</li><li>Stars, awards, amenities, room prices, marketing copy and brand reputation do not establish that field. Neither do Vista <strong>Select / Premier / Elite</strong> subscription tiers and their article entitlements.</li><li>Vista&#x27;s competitive tier helper maps Luxury to <code>luxury</code>, Upper Upscale and Upscale to <code>upscale</code>, and lower scales to <code>midscale</code>. Do not reuse that lossy helper as a five-category classifier.</li><li>A possible future crosswalk could map verified Upper Upscale to Premium / Upper Upscale and verified Upscale to Upscale. Luxury versus Ultra-Luxury and the boundaries of Select-Service / Value still need explicit policy and evidence. No crosswalk is approved here.</li><li>Until that policy and official classification evidence exist, class is <strong>unknown</strong>, not guessed. Even a profile selecting all five categories does not convert an unclassified property into a classified one. The safe draft outcome is Needs review.</li></ul><h2 id="section-5">3. Screenshot vocabulary</h2><p>Source: <code>attached_assets/image_1796659265790.png</code>, inspected directly.</p><p><strong>Geography:</strong> “All destinations” includes worldwide coverage. Otherwise select a city, region or country using place identities. The screenshot&#x27;s local sample of 50 places is not a complete geocoder. A missing place is not evidence the hotel is outside the market.</p><p><strong>Exactly five category choices:</strong> Ultra-Luxury; Luxury; Premium / Upper Upscale; Upscale; Select-Service / Value. “All categories” explicitly includes every listed category. “Other category (optional)” is review text, not a sixth normalized choice.</p><p><strong>Focus areas / Publisher interests:</strong></p><ol><li>Food, Drink &amp; Nightlife</li><li>Wellness &amp; Retreats</li><li>Outdoor Adventure &amp; Sports</li><li>Design, Culture &amp; Unique Stays</li><li>Luxury Travel</li><li>Affordable Travel &amp; Value</li><li>Family &amp; Multigenerational Travel</li><li>Romance &amp; Celebrations</li><li>Beaches, Resorts &amp; Secluded Escapes</li><li>Business Travel, Meetings &amp; Groups</li><li>Cruises &amp; Yachting</li></ol><p>“Other interests” remains unstructured review text until mapped explicitly. It never silently becomes a catalog topic.</p><p><strong>Editorial voice:</strong> choose <strong>one to three</strong> of Authoritative, Witty, Aspirational, Practical, Personal, Local insider.</p><h2 id="section-6">4. Fictional brand profiles</h2><p>Every row is an authored demonstration, not a factual preference or replacement for current brand topic lists. Selected geographies use OR; selected categories use OR; at least one relevant mapped focus must overlap. Focus alone never supplies a missing geography or class.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Brand</th><th scope="col">Geography</th><th scope="col">Categories</th><th scope="col">Focus areas</th><th scope="col">Tones</th><th scope="col">Repeat months</th></tr></thead><tbody><tr><td>Luxury Columnist</td><td>Worldwide</td><td>Ultra-Luxury; Luxury; Premium / Upper Upscale</td><td>Luxury Travel; Food, Drink &amp; Nightlife; Design, Culture &amp; Unique Stays; Wellness &amp; Retreats</td><td>Authoritative; Aspirational</td><td>6 default</td></tr><tr><td>Open Air Journal</td><td>North America; Europe</td><td>All five</td><td>Outdoor Adventure &amp; Sports; Beaches, Resorts &amp; Secluded Escapes</td><td>Practical; Personal</td><td>6 default</td></tr><tr><td>Table Notebook</td><td>United States; France; Italy; Spain</td><td>All five</td><td>Food, Drink &amp; Nightlife</td><td>Local insider; Authoritative</td><td>3 override</td></tr><tr><td>Design Dispatch</td><td>Worldwide</td><td>Luxury; Premium / Upper Upscale; Upscale</td><td>Design, Culture &amp; Unique Stays</td><td>Authoritative; Personal</td><td>6 default</td></tr><tr><td>City Weekender</td><td>New York City; London; Barcelona</td><td>Premium / Upper Upscale; Upscale; Select-Service / Value</td><td>Design, Culture &amp; Unique Stays; Food, Drink &amp; Nightlife; Affordable Travel &amp; Value; Business Travel, Meetings &amp; Groups</td><td>Witty; Practical; Local insider</td><td>6 default</td></tr><tr><td>Slow Stays</td><td>Europe; Caribbean</td><td>Luxury; Premium / Upper Upscale; Upscale</td><td>Wellness &amp; Retreats; Romance &amp; Celebrations; Beaches, Resorts &amp; Secluded Escapes</td><td>Personal; Aspirational</td><td>12 override</td></tr><tr><td>Wellness Notes</td><td>Worldwide</td><td>Luxury; Premium / Upper Upscale; Upscale</td><td>Wellness &amp; Retreats</td><td>Practical; Authoritative</td><td>0 override demonstration</td></tr></tbody></table></div><p>Zero is deliberately included to expose the policy choice, not to recommend disabling repeat protection in practice.</p><h3 id="section-7">Explicit draft topic-to-focus map</h3><p>This is a versioned, human-reviewed proposal for existing prototype catalog topics, not keyword matching. It does not add any topic to any hotel.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Existing topic IDs</th><th scope="col">Relevant screenshot focus</th></tr></thead><tbody><tr><td><code>fine-dining</code>, <code>rooftop-bars</code>, <code>farm-to-table</code>, <code>wine-country</code></td><td>Food, Drink &amp; Nightlife</td></tr><tr><td><code>wellness</code>, <code>urban-retreats</code></td><td>Wellness &amp; Retreats</td></tr><tr><td><code>adventure</code>, <code>mountain-retreats</code>, <code>sustainability</code></td><td>Outdoor Adventure &amp; Sports</td></tr><tr><td><code>architecture</code>, <code>arts-culture</code>, <code>boutique</code>, <code>historic</code>, <code>art-hotels</code></td><td>Design, Culture &amp; Unique Stays</td></tr><tr><td><code>romantic</code></td><td>Romance &amp; Celebrations</td></tr><tr><td><code>beachfront</code>, <code>notable-pools</code>, <code>waterfront</code></td><td>Beaches, Resorts &amp; Secluded Escapes</td></tr></tbody></table></div><p>The sustainability mapping is particularly provisional: approve its editorial relevance, not an environmental claim. This map is about the planned topic, not every amenity at the hotel. Example: a dining plan does not pass Wellness Notes merely because the hotel also has a spa.</p><p>Luxury Travel, Affordable Travel &amp; Value, Family &amp; Multigenerational Travel, Business Travel, Meetings &amp; Groups, and Cruises &amp; Yachting have <strong>no mapped topic in this initial map</strong>. Selecting one does not match every topic at a luxury/value/business hotel. An explicitly reviewed topic mapped only to other focuses gives Not eligible; a new or unresolved topic mapping gives Needs review. No new catalog topics are invented to fill gaps.</p><p>Tone adds editorial context only: “An authoritative, aspirational treatment could emphasize the architectural story.” A practical or witty preference cannot reject a hotel. Missing/invalid tone preferences require profile review, not a claim that hotel tone mismatches. A future tone exclusion needs separately approved hotel/topic tone metadata and rules.</p><h2 id="section-8">5. Deterministic decision table</h2><p>Evaluate all applicable checks and return every known reason in this order: identity/plan, geography, class, focus, repeat coverage, data quality, commitments, tone context. Final status precedence: <strong>any definitive exclusion → Not eligible; otherwise any required unknown/conflict → Needs review; otherwise Recommend</strong>. Preserve review warnings even when a known exclusion determines the status.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Check</th><th scope="col">Pass</th><th scope="col">Definitive exclusion → Not eligible</th><th scope="col">Required unknown → Needs review</th></tr></thead><tbody><tr><td>Identity and plan</td><td>Stable hotel and brand IDs; topic is active and already planned for that hotel</td><td>Confirmed topic absent from the plan or retired: “This topic is not an active planned offer.”</td><td>Missing/conflicting ID or unreadable plan; do not evaluate a guessed identity</td></tr><tr><td>Geography</td><td>Worldwide plus known hotel location; or hotel equals/is descendant of any selected place</td><td>Verified location and complete ancestry outside every selected place: “Hotel is outside this brand&#x27;s selected geographies.”</td><td>Unresolved location, incomplete ancestry, unknown place ID or selected mode with empty list</td></tr><tr><td>Class</td><td>Verified normalized category is one of selected values, or all mode</td><td>Verified category outside selected set: “Hotel category is not selected by this brand.”</td><td>No official classification/crosswalk; invalid selection or unreviewed Other</td></tr><tr><td>Focus for this planned topic</td><td>Nonempty intersection of brand focuses and the topic&#x27;s explicit map</td><td>Resolved map with no overlap: “This planned topic does not map to this brand&#x27;s focus areas.”</td><td>Missing/unreviewed mapping, no focuses, unknown focus IDs or unresolved Other interests</td></tr><tr><td>Published repeat coverage</td><td>No confirmed dated coverage inside the window and history certified complete for this pair and period</td><td>Any confirmed coverage inside window: “This brand published this hotel on [date] within its [N]-month window, on [topic or topic not recorded].”</td><td>Missing/ambiguous dates, future dates, identity conflicts, inaccessible or uncertified history</td></tr><tr><td>Current assignments</td><td>None affecting this brand-hotel or already-committed slot</td><td>No additional coverage exclusion; this is not publication history</td><td>Active commitment: “Already assigned: review the existing commitment before another recommendation.” Show brand, hotel, topics, slot and due date separately</td></tr><tr><td>Tone</td><td>Valid one-to-three tones; append suggested framing</td><td>Never an exclusion in v1</td><td>Missing/invalid profile tones require editorial setup review, not inferred tone fit</td></tr></tbody></table></div><p>Worldwide and all-category modes must be explicit, not inferred from empty arrays. Selected sets must be nonempty. Repeat months must be a nonnegative safe integer; null/missing inherits six, zero is an intentional override, negative/fractional/invalid values require review. Unknown brands never inherit another brand&#x27;s preferences. Invalid evaluation dates require review.</p><h3 id="section-9">Geographic membership</h3><p>Match by stable place IDs and explicit ancestry, never by substring or city name. A New York City hotel matches New York state, United States and North America. A London hotel does not match New York City. Caribbean is a geographic region, not a country. The prototype puts Puerto Rico under Caribbean; a mainland United States branch does not include it implicitly. If a brand wants all US jurisdictions, define explicit territory membership or choose Puerto Rico as well; do not guess political containment from this browsing hierarchy. Selected overlapping places count once. Resolve missing ancestry and cyclic/invalid graphs before allowing a pass.</p><h2 id="section-10">6. Cross-topic repeat coverage policy</h2><h3 id="section-11">Identity, dates and boundary</h3><p><strong>Proposed default:</strong> evaluate at recommendation time, using the actual supplied evaluation instant, converted to an <strong>America/New_York</strong> calendar date <code>E</code>. Persist the instant, timezone, derived date and preference/map versions in the explanation. Never depend on a reviewer&#x27;s browser timezone.</p><p>Default exclusion key: <strong>stable publisher-brand ID + stable hotel ID</strong>, across <strong>all topics, authors, article types and channels of that brand</strong>. Do not include topic ID in this key and do not block sibling brands merely because they share a parent publisher organization. A rename keeps its ID; mergers/brand reassignment need an explicit audited identity policy.</p><p>For effective repeat months <code>N &gt; 0</code>, compute <code>C = E minus N calendar months</code>, clamping the day to the last valid day of the target month. Block a confirmed original publication date <code>P</code> exactly when <strong><code>C &lt; P &lt;= E</code></strong>. This proposal treats the exact cutoff date as eligible again; today is included. It is not a rolling 180-day or approximate six-times-30-day rule.</p><p>Use valid Gregorian calendar dates, including leap years. Subtract the whole month count directly from E, then clamp once; do not repeatedly subtract one month, which can drift. Reevaluate using E rather than assuming <code>P + N months</code> is always the inverse at month-end.</p><p>For the worked examples: evaluation instant <strong>2026-12-07T17:00:00Z</strong>, E <strong>2026-12-07</strong> in America/New_York, default C <strong>2026-06-07</strong>. A recommendation today is blocked by a publication on 8 June through 7 December, regardless of planned publication month. On 7 June it is outside the draft open-left interval.</p><p><strong>Original publication date only:</strong> store source evidence identifying the first publication, not last modified, re-recorded, rediscovered, award or URL-receipt time. Timestamped publication evidence must include an offset/zone and be converted into the evaluation timezone. Example: <code>2026-06-08T01:00:00Z</code> becomes 7 June in New York, exactly the cutoff and therefore outside the window; <code>2026-06-08T05:00:00Z</code> becomes 8 June and blocks.</p><p>For date-only evidence, record its source calendar/timezone. Accept it as canonical only if confirmed in the chosen New York calendar or manually verified to the correct canonical date. If a different or unknown source timezone could change the day, require review, especially at the boundary; never parse an unzoned date through browser-local time. Existing date-only launch dates need this provenance check before automated use.</p><h3 id="section-12">Unknowns, overrides and planned-date alternative</h3><ul><li><strong>Known dated coverage wins:</strong> one confirmed in-window row blocks even when another row lacks a date. Keep the undated warning too.</li><li><strong>Unknown history is not no history:</strong> empty storage, missing imports, failed reads, ambiguous dates, unclear brand/hotel links, or a lack of completeness confirmation gives Needs review unless a definitive exclusion already applies. Require an audited statement that this pair&#x27;s history is complete through E over the queried window, including resolution of relevant undated records. A current monitoring feed alone does not prove earlier coverage absent.</li><li><strong>N = 0:</strong> deliberately disables the dated-repeat exclusion, including coverage today. It does not waive identity, original-date integrity, history availability, future-date validation or active-commitment checks. A clean, complete, known history can pass despite yesterday&#x27;s publication; missing/ambiguous history still needs review. This conservative zero-month policy requires approval.</li><li>A missing/null override uses six; Slow Stays&#x27; twelve and Table Notebook&#x27;s three use the same arithmetic. Explanations must show effective N and whether default or override.</li><li>A supposedly already-published row dated after the evaluation instant/date is inconsistent. Do not count it as past coverage, silently ignore it, or convert it into an assignment. Return Needs review pending correction; if it is really scheduled work, show it as an active commitment. A timestamp later today than the evaluation instant is also future evidence.</li><li>No automatic expiration of an undated warning. A known old dated row can be outside the window, but an undated row cannot be assumed old.</li><li><strong>Explicit alternative, not default:</strong> evaluate against a selected future planned publication date. That would change the result and must show its evaluation basis prominently, retain known active assignments, query history completeness as of the observation time, and recheck on actual recommendation/assignment/publication as approved. Future completeness cannot be certified today. Do not quietly evaluate today’s recommendation against its planned delivery month. This alternative is not specified for launch approval here.</li></ul><h3 id="section-13">URLs, multi-hotel articles and current commitments</h3><p>Proposed ingestion contract, not an application change:</p><ol><li>Validate HTTP(S); retain original URL and evidence. A conservative normalized identity lowercases host, removes fragment and default port, and removes only known tracking parameters (<code>utm_*</code>, <code>gclid</code>, <code>fbclid</code>), sorting remaining query parameters. Preserve path case, trailing slash, scheme and meaningful query parameters unless reviewed canonical/redirect evidence establishes equivalence. No network canonicalization is performed by this proposal.</li><li>Deduplicate coverage observations by <strong>brand ID + hotel ID + canonical article identity</strong>. Topic tags are attributes, not part of the key. Different-topic rows for the same article do not restart the original publication date. Conflicting dates need source reconciliation, not “take the latest.”</li><li>One article can have many explicit hotel links. Once coverage is confirmed, each hotel gets its own link and cooldown check, while the article remains one article. Never merge two hotels because they share a URL, merge two brands because they share a host, or infer the publishing brand from parent organization/domain alone. Shared URL/brand attribution conflicts require review; confirmed separately attributed coverage remains separate per brand.</li><li>Unresolved multi-hotel records are retained in a review queue, not silently assigned to the first hotel and not used to allocate annual capacity. Flag all known possibly affected brand-hotel pairs as Needs review until editorial coverage links are confirmed. Confirmed per-hotel coverage links can be used for repeat checks independently of unresolved payable/annual allocation; this proposal does not decide multi-award article policy.</li><li>Distinguish unreadable history from a verified complete empty history. Link duplicate award/legacy/monitoring observations before counting history. Retain provenance rather than deleting conflicts.</li><li>Show current assignments in a separate list. For this brand-hotel across topics, an active assignment gives Needs review to prevent a duplicate commitment. A committed planned slot is never reopened. Another brand&#x27;s unrelated hotel assignment is context only unless it occupies the same slot. Cancelled work is not publication and is not an active commitment. Moving work between topics cannot evade either check.</li></ol><h2 id="section-14">7. Side-by-side worked examples</h2><p>All hotel categories, history and preferences in these examples are <strong>fictional scenario inputs</strong>, not sourced classifications or real coverage. “Mercer” means fictional catalog hotel <code>mercer-house</code>, New York City; normalized category <strong>Upscale</strong>, already-planned <code>fine-dining</code>, <code>architecture</code>, <code>wellness</code> and <code>boutique</code> topics for the scenario. Every case is independent, with complete verified history and no commitments unless a change is stated. The baseline uses Design Dispatch, <code>architecture</code>, E = 7 December 2026. Other eligibility gates pass unless explicitly stated.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Case</th><th scope="col">Input or change from baseline</th><th scope="col">Decision</th><th scope="col">Plain-language explanation</th></tr></thead><tbody><tr><td>Passing pair</td><td>Mercer × Design Dispatch × architecture; no prior coverage</td><td>Recommend</td><td>Worldwide, Upscale selected, Architecture maps to Design, Culture &amp; Unique Stays, and no repeat coverage.</td></tr><tr><td>Wrong geography</td><td>Mercer × Slow Stays × wellness</td><td>Not eligible</td><td>New York City is outside Europe and Caribbean. Wellness and category pass.</td></tr><tr><td>Wrong class</td><td>Mercer × Luxury Columnist × architecture</td><td>Not eligible</td><td>Fictional Upscale category is outside this brand&#x27;s three selected categories; geography and topic pass.</td></tr><tr><td>Unrelated topic</td><td>Mercer × Wellness Notes × fine-dining</td><td>Not eligible</td><td>Planned Fine Dining maps to Food, Drink &amp; Nightlife, not Wellness &amp; Retreats. Its other spa topic does not rescue this pair.</td></tr><tr><td>Tone context</td><td>Mercer × City Weekender × architecture</td><td>Recommend</td><td>NYC, Upscale and Design focus pass. Witty/Practical/Local insider suggest approachable local framing; there is no hotel tone exclusion.</td></tr><tr><td>Recent different topic</td><td>Baseline plus Design Dispatch covered Mercer on <code>boutique</code>, 2026-10-12</td><td>Not eligible</td><td>This brand covered this hotel within six months. Changing to architecture does not bypass it.</td></tr><tr><td>Different brand, same hotel</td><td>City Weekender × Mercer × architecture; only Design Dispatch covered Mercer on 2026-10-12</td><td>Recommend</td><td>Design Dispatch&#x27;s history does not block City Weekender, even if a parent group were shared.</td></tr><tr><td>Per-brand shorter window</td><td>Mercer × Table Notebook × fine-dining; that brand published Mercer on 2026-08-15</td><td>Recommend</td><td>Three-month override has C = 2026-09-07; August is outside it. Under six months the same date would block.</td></tr><tr><td>Per-brand longer window</td><td>Fictional hotel H-EU in Florence, Upscale, planned wellness × Slow Stays; P = 2026-02-10</td><td>Not eligible</td><td>Twelve-month override has C = 2025-12-07, so February blocks; a six-month default would not. H-EU is a scenario alias, not a new catalog entry.</td></tr><tr><td>Zero-month override</td><td>Mercer × Wellness Notes × wellness; known P = 2026-12-06</td><td>Recommend</td><td>Explicit zero disables dated repeats; all integrity/completeness checks pass.</td></tr><tr><td>Unknown classification</td><td>Baseline with official category unknown</td><td>Needs review</td><td>Obtain classification and approved crosswalk; do not infer from hotel reputation or architecture.</td></tr><tr><td>Unknown publication date</td><td>Baseline with confirmed Design Dispatch/Mercer URL but original publication date null</td><td>Needs review</td><td>URL receipt on 2026-12-01 is not the original publication date.</td></tr><tr><td>Current assignment only</td><td>Baseline with Design Dispatch already assigned Mercer&#x27;s boutique article, no publication</td><td>Needs review</td><td>Review the existing commitment before recommending another topic. It is not six-month published coverage.</td></tr><tr><td>Real property boundary</td><td>Aman New York × Design Dispatch × already-planned architecture; official category unavailable</td><td>Needs review</td><td>Reference facts do not verify market class. Any separate fictional demo class cannot override that unknown in real-data evaluation.</td></tr></tbody></table></div><h2 id="section-15">8. Boundary acceptance scenarios</h2><p>These are expected outcomes for future implementation tests, not an implemented matcher. Except where noted, all other gates pass, history is complete and N = 6.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Proposal comparison table"><table><thead><tr><th scope="col">Scenario</th><th scope="col">Expected outcome</th></tr></thead><tbody><tr><td>E 2026-12-07; P 2026-06-06 / 06-07 / 06-08</td><td>Recommend / Recommend / Not eligible respectively: cutoff is open-left.</td></tr><tr><td>E 2026-12-07; P today with no future timestamp</td><td>Not eligible: today is included.</td></tr><tr><td>E 2026-08-31; subtract six months</td><td>C = 2026-02-28; P February 28 passes; March 1 blocks.</td></tr><tr><td>E 2028-08-31; subtract six months</td><td>Leap-year C = 2028-02-29; P February 29 passes; March 1 blocks.</td></tr><tr><td>E 2026-03-31; N = 1</td><td>C = 2026-02-28, not March 3 or a 30-day approximation.</td></tr><tr><td>E 2026-12-07; N = 12</td><td>C = 2025-12-07; cross-year subtraction retains day.</td></tr><tr><td>Evaluation 2026-12-08T02:00:00Z</td><td>E remains December 7 in New York, regardless of browser timezone.</td></tr><tr><td>P timestamp 2026-06-08T01:00:00Z versus 05:00:00Z</td><td>June 7 passes versus June 8 blocks in New York.</td></tr><tr><td>Date-only P near cutoff with unknown source timezone</td><td>Needs review; cannot choose the day silently.</td></tr><tr><td>E December 7, planned delivery March 2027, P October 12</td><td>Not eligible now; do not use March to make it pass today.</td></tr><tr><td>P December 8 at E December 7, or P later than today&#x27;s evaluation instant</td><td>Needs review; invalid already-published future record.</td></tr><tr><td>One undated row plus a confirmed October 12 row</td><td>Not eligible with an additional unresolved-date warning.</td></tr><tr><td>No rows, but unavailable/unconfirmed history</td><td>Needs review, not Recommend.</td></tr><tr><td>Complete reviewed empty history</td><td>Recommend, if other gates pass.</td></tr><tr><td>N absent/null versus zero</td><td>Six-month default versus explicit disabled dated-repeat rule; zero is not replaced by six through a truthy default.</td></tr><tr><td>N = 0 with undated row, future row or missing history certification</td><td>Needs review.</td></tr><tr><td>N negative, fractional or invalid; evaluation date invalid</td><td>Needs review with configuration error; do not silently substitute a permissive value.</td></tr><tr><td>Duplicate URL differing only by fragment/known tracking parameters, same hotel and brand</td><td>One observation group; preserve original date and union confirmed topic tags.</td></tr><tr><td>Same URL, confirmed two hotels</td><td>Two coverage links; evaluate each hotel&#x27;s cooldown separately, one article identity.</td></tr><tr><td>Same URL, unresolved hotel or brand attribution</td><td>Needs review for possibly affected pairs, no first-hotel or parent-group inference.</td></tr><tr><td>Same hotel, two confirmed different brand IDs under one group</td><td>Only the brand with its own recent coverage is blocked.</td></tr><tr><td>New/unreviewed topic map; valid but nonoverlapping mapped topic</td><td>Needs review; Not eligible respectively.</td></tr><tr><td>All categories + unknown hotel class; worldwide + unknown hotel location</td><td>Needs review, not an inferred fact.</td></tr><tr><td>Known wrong geography plus unknown original publication date</td><td>Not eligible with both the geographic exclusion and date-review warning.</td></tr><tr><td>Same brand-hotel active assignment on another topic</td><td>Needs review, separately displayed; no invented publication date.</td></tr><tr><td>Selected mode with empty values; four tones; unreviewed Other</td><td>Needs review until profile configuration is repaired.</td></tr></tbody></table></div><h2 id="section-16">9. Structured appendix</h2><p>Companion file: <a href="#sample-data"><code>publisher-matching-v1.samples.json</code></a>.</p><p>It is <strong>fictional, documentation-only</strong>, not a seed/import file and not referenced by application code. It includes exact screenshot vocabulary, geography/category modes, all seven profiles, tone selections, cooldown default/overrides, explicit topic mappings, separate fictional hotel classification overlays, and a proposed coverage/history contract. It uses prototype IDs for readability; production UUID crosswalks are not invented.</p><p><code>geography.mode = worldwide</code> and <code>hotelCategories.mode = all</code> use empty ID lists intentionally; the mode, not emptiness, carries meaning. <code>selected</code> requires nonempty valid IDs. Null <code>repeatCoverageMonths</code> means inherit six. Focus lists contain one or more controlled IDs, tones contain one to three unique controlled IDs. No profile is approved for live use.</p><p>Demo overlays must be loaded only in an explicit fictional scenario context, never as fallback classification for real properties. In particular Aman New York&#x27;s real official class remains unknown while a separately named demo scenario may posit Luxury. That scenario is not evidence.</p><h2 id="section-17">10. Decisions required before implementation</h2><ol><li>Approve or revise the three-outcome table, definitive-exclusion precedence, conservative all-mode unknown handling, and advisory-only placement. Who reviews unresolved rows, and where?</li><li>Obtain actual brand consent/preferences; approve brand-level ownership versus creator profiles and the mapping to Vista brand IDs. Resolve legacy publisher IDs without matching by display name.</li><li>Approve the exact topic-focus map, especially sustainability, and handling for focuses with no corresponding planned topics. Do not silently broaden Luxury Travel to all luxury-hotel topics.</li><li>Identify the authoritative hotel-class provider and approve the five-category crosswalk, especially Ultra-Luxury versus Luxury and Select-Service / Value. Decide what official verification and freshness mean.</li><li>Approve default six months, brand-specific overrides (including whether zero is allowed), open-left boundary, single-clamp month arithmetic, New York timezone and recommendation-time evaluation. Planned-date evaluation remains a separate alternative.</li><li>Define coverage completeness and source precedence, original-date evidence, date-only timezone verification, correction audits, URL canonicalization and syndication rules. A nullable timestamp or source label alone is insufficient.</li><li>Approve coverage inclusion for supporting hotels/mentions, confirmed multi-hotel links and ambiguous brand attributions, without conflating this with annual allocation or multi-award payment rules.</li><li>Approve current-assignment review behavior and brand rename/merge history treatment. Do not automatically clear existing commitments.</li></ol><p><strong>Approval of this document would approve a specification only.</strong> Application implementation, live preference entry, migration, matching enablement and changes to curated recipients require separate explicit authorization. No Coda writes, GitHub issues, authentication, production migrations or external integrations were performed.</p><h2 id="sample-data">Full structured sample-data appendix</h2><p>Fictional, documentation-only. Included here so this review copy works without external files. The companion JSON file contains the same data.</p><details><summary>Read all seven profiles and the structured data contract</summary><pre>{
+  &quot;schemaVersion&quot;: &quot;proposal-v1&quot;,
+  &quot;status&quot;: &quot;fictional-documentation-only-not-approved&quot;,
+  &quot;fictional&quot;: true,
+  &quot;notice&quot;: &quot;All preferences, coverage examples and demo classification overlays are fictional. Not a live seed, not imported by the app, not evidence of official classification.&quot;,
+  &quot;vocabularySource&quot;: &quot;attached_assets/image_1796659265790.png&quot;,
+  &quot;defaults&quot;: {
+    &quot;repeatCoverageMonths&quot;: 6,
+    &quot;evaluationBasis&quot;: &quot;recommendation-time&quot;,
+    &quot;calendarTimezone&quot;: &quot;America/New_York&quot;,
+    &quot;exampleEvaluationInstant&quot;: &quot;2026-12-07T17:00:00Z&quot;,
+    &quot;exampleEvaluationDate&quot;: &quot;2026-12-07&quot;,
+    &quot;interval&quot;: &quot;cutoff-exclusive-evaluation-date-inclusive&quot;,
+    &quot;monthArithmetic&quot;: &quot;subtract-whole-month-count-then-clamp-once&quot;,
+    &quot;repeatKeyFields&quot;: [
+      &quot;publisherBrandId&quot;,
+      &quot;hotelId&quot;
+    ],
+    &quot;zeroMonths&quot;: &quot;disable-dated-repeat-exclusion-only&quot;,
+    &quot;unknownPolicy&quot;: &quot;needs-review-unless-definitive-exclusion&quot;,
+    &quot;toneIsEligibilityGate&quot;: false
+  },
+  &quot;hotelCategoryVocabulary&quot;: [
+    {
+      &quot;id&quot;: &quot;ultra-luxury&quot;,
+      &quot;label&quot;: &quot;Ultra-Luxury&quot;
+    },
+    {
+      &quot;id&quot;: &quot;luxury&quot;,
+      &quot;label&quot;: &quot;Luxury&quot;
+    },
+    {
+      &quot;id&quot;: &quot;premium-upper-upscale&quot;,
+      &quot;label&quot;: &quot;Premium / Upper Upscale&quot;
+    },
+    {
+      &quot;id&quot;: &quot;upscale&quot;,
+      &quot;label&quot;: &quot;Upscale&quot;
+    },
+    {
+      &quot;id&quot;: &quot;select-service-value&quot;,
+      &quot;label&quot;: &quot;Select-Service / Value&quot;
+    }
+  ],
+  &quot;focusAreaVocabulary&quot;: [
+    {
+      &quot;id&quot;: &quot;food-drink-nightlife&quot;,
+      &quot;label&quot;: &quot;Food, Drink &amp; Nightlife&quot;
+    },
+    {
+      &quot;id&quot;: &quot;wellness-retreats&quot;,
+      &quot;label&quot;: &quot;Wellness &amp; Retreats&quot;
+    },
+    {
+      &quot;id&quot;: &quot;outdoor-adventure-sports&quot;,
+      &quot;label&quot;: &quot;Outdoor Adventure &amp; Sports&quot;
+    },
+    {
+      &quot;id&quot;: &quot;design-culture-unique-stays&quot;,
+      &quot;label&quot;: &quot;Design, Culture &amp; Unique Stays&quot;
+    },
+    {
+      &quot;id&quot;: &quot;luxury-travel&quot;,
+      &quot;label&quot;: &quot;Luxury Travel&quot;
+    },
+    {
+      &quot;id&quot;: &quot;affordable-travel-value&quot;,
+      &quot;label&quot;: &quot;Affordable Travel &amp; Value&quot;
+    },
+    {
+      &quot;id&quot;: &quot;family-multigenerational-travel&quot;,
+      &quot;label&quot;: &quot;Family &amp; Multigenerational Travel&quot;
+    },
+    {
+      &quot;id&quot;: &quot;romance-celebrations&quot;,
+      &quot;label&quot;: &quot;Romance &amp; Celebrations&quot;
+    },
+    {
+      &quot;id&quot;: &quot;beaches-resorts-secluded-escapes&quot;,
+      &quot;label&quot;: &quot;Beaches, Resorts &amp; Secluded Escapes&quot;
+    },
+    {
+      &quot;id&quot;: &quot;business-travel-meetings-groups&quot;,
+      &quot;label&quot;: &quot;Business Travel, Meetings &amp; Groups&quot;
+    },
+    {
+      &quot;id&quot;: &quot;cruises-yachting&quot;,
+      &quot;label&quot;: &quot;Cruises &amp; Yachting&quot;
+    }
+  ],
+  &quot;toneVocabulary&quot;: [
+    {
+      &quot;id&quot;: &quot;authoritative&quot;,
+      &quot;label&quot;: &quot;Authoritative&quot;
+    },
+    {
+      &quot;id&quot;: &quot;witty&quot;,
+      &quot;label&quot;: &quot;Witty&quot;
+    },
+    {
+      &quot;id&quot;: &quot;aspirational&quot;,
+      &quot;label&quot;: &quot;Aspirational&quot;
+    },
+    {
+      &quot;id&quot;: &quot;practical&quot;,
+      &quot;label&quot;: &quot;Practical&quot;
+    },
+    {
+      &quot;id&quot;: &quot;personal&quot;,
+      &quot;label&quot;: &quot;Personal&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local-insider&quot;,
+      &quot;label&quot;: &quot;Local insider&quot;
+    }
+  ],
+  &quot;profiles&quot;: [
+    {
+      &quot;publisherBrandId&quot;: &quot;luxury-columnist&quot;,
+      &quot;name&quot;: &quot;Luxury Columnist&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;worldwide&quot;,
+        &quot;placeIds&quot;: []
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;ids&quot;: [
+          &quot;ultra-luxury&quot;,
+          &quot;luxury&quot;,
+          &quot;premium-upper-upscale&quot;
+        ]
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;luxury-travel&quot;,
+        &quot;food-drink-nightlife&quot;,
+        &quot;design-culture-unique-stays&quot;,
+        &quot;wellness-retreats&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;authoritative&quot;,
+        &quot;aspirational&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: null,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;open-air-journal&quot;,
+      &quot;name&quot;: &quot;Open Air Journal&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;placeIds&quot;: [
+          &quot;north-america&quot;,
+          &quot;europe&quot;
+        ]
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;all&quot;,
+        &quot;ids&quot;: []
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;outdoor-adventure-sports&quot;,
+        &quot;beaches-resorts-secluded-escapes&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;practical&quot;,
+        &quot;personal&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: null,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;table-notebook&quot;,
+      &quot;name&quot;: &quot;Table Notebook&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;placeIds&quot;: [
+          &quot;united-states&quot;,
+          &quot;france&quot;,
+          &quot;italy&quot;,
+          &quot;spain&quot;
+        ]
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;all&quot;,
+        &quot;ids&quot;: []
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;food-drink-nightlife&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;local-insider&quot;,
+        &quot;authoritative&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: 3,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;design-dispatch&quot;,
+      &quot;name&quot;: &quot;Design Dispatch&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;worldwide&quot;,
+        &quot;placeIds&quot;: []
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;ids&quot;: [
+          &quot;luxury&quot;,
+          &quot;premium-upper-upscale&quot;,
+          &quot;upscale&quot;
+        ]
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;authoritative&quot;,
+        &quot;personal&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: null,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;city-weekender&quot;,
+      &quot;name&quot;: &quot;City Weekender&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;placeIds&quot;: [
+          &quot;new-york-city&quot;,
+          &quot;london&quot;,
+          &quot;barcelona&quot;
+        ]
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;ids&quot;: [
+          &quot;premium-upper-upscale&quot;,
+          &quot;upscale&quot;,
+          &quot;select-service-value&quot;
+        ]
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;design-culture-unique-stays&quot;,
+        &quot;food-drink-nightlife&quot;,
+        &quot;affordable-travel-value&quot;,
+        &quot;business-travel-meetings-groups&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;witty&quot;,
+        &quot;practical&quot;,
+        &quot;local-insider&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: null,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;slow-stays&quot;,
+      &quot;name&quot;: &quot;Slow Stays&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;placeIds&quot;: [
+          &quot;europe&quot;,
+          &quot;caribbean&quot;
+        ]
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;ids&quot;: [
+          &quot;luxury&quot;,
+          &quot;premium-upper-upscale&quot;,
+          &quot;upscale&quot;
+        ]
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;wellness-retreats&quot;,
+        &quot;romance-celebrations&quot;,
+        &quot;beaches-resorts-secluded-escapes&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;personal&quot;,
+        &quot;aspirational&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: 12,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    },
+    {
+      &quot;publisherBrandId&quot;: &quot;wellness-notes&quot;,
+      &quot;name&quot;: &quot;Wellness Notes&quot;,
+      &quot;fictional&quot;: true,
+      &quot;preferenceVersion&quot;: &quot;fictional-v1&quot;,
+      &quot;geography&quot;: {
+        &quot;mode&quot;: &quot;worldwide&quot;,
+        &quot;placeIds&quot;: []
+      },
+      &quot;hotelCategories&quot;: {
+        &quot;mode&quot;: &quot;selected&quot;,
+        &quot;ids&quot;: [
+          &quot;luxury&quot;,
+          &quot;premium-upper-upscale&quot;,
+          &quot;upscale&quot;
+        ]
+      },
+      &quot;focusAreaIds&quot;: [
+        &quot;wellness-retreats&quot;
+      ],
+      &quot;toneIds&quot;: [
+        &quot;practical&quot;,
+        &quot;authoritative&quot;
+      ],
+      &quot;repeatCoverageMonths&quot;: 0,
+      &quot;otherCategory&quot;: null,
+      &quot;otherInterests&quot;: null
+    }
+  ],
+  &quot;topicFocusMap&quot;: {
+    &quot;version&quot;: &quot;draft-v1-not-approved&quot;,
+    &quot;reviewStatus&quot;: &quot;proposed&quot;,
+    &quot;byExistingCatalogTopicId&quot;: {
+      &quot;fine-dining&quot;: [
+        &quot;food-drink-nightlife&quot;
+      ],
+      &quot;rooftop-bars&quot;: [
+        &quot;food-drink-nightlife&quot;
+      ],
+      &quot;farm-to-table&quot;: [
+        &quot;food-drink-nightlife&quot;
+      ],
+      &quot;wine-country&quot;: [
+        &quot;food-drink-nightlife&quot;
+      ],
+      &quot;wellness&quot;: [
+        &quot;wellness-retreats&quot;
+      ],
+      &quot;urban-retreats&quot;: [
+        &quot;wellness-retreats&quot;
+      ],
+      &quot;adventure&quot;: [
+        &quot;outdoor-adventure-sports&quot;
+      ],
+      &quot;mountain-retreats&quot;: [
+        &quot;outdoor-adventure-sports&quot;
+      ],
+      &quot;sustainability&quot;: [
+        &quot;outdoor-adventure-sports&quot;
+      ],
+      &quot;architecture&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;arts-culture&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;boutique&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;historic&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;art-hotels&quot;: [
+        &quot;design-culture-unique-stays&quot;
+      ],
+      &quot;romantic&quot;: [
+        &quot;romance-celebrations&quot;
+      ],
+      &quot;beachfront&quot;: [
+        &quot;beaches-resorts-secluded-escapes&quot;
+      ],
+      &quot;notable-pools&quot;: [
+        &quot;beaches-resorts-secluded-escapes&quot;
+      ],
+      &quot;waterfront&quot;: [
+        &quot;beaches-resorts-secluded-escapes&quot;
+      ]
+    },
+    &quot;focusAreaIdsWithoutMappedTopics&quot;: [
+      &quot;luxury-travel&quot;,
+      &quot;affordable-travel-value&quot;,
+      &quot;family-multigenerational-travel&quot;,
+      &quot;business-travel-meetings-groups&quot;,
+      &quot;cruises-yachting&quot;
+    ]
+  },
+  &quot;fictionalClassificationOverlays&quot;: [
+    {
+      &quot;scenarioId&quot;: &quot;fictional-mercer-example&quot;,
+      &quot;hotelId&quot;: &quot;mercer-house&quot;,
+      &quot;fictional&quot;: true,
+      &quot;categoryId&quot;: &quot;upscale&quot;,
+      &quot;classificationStatus&quot;: &quot;fictional-scenario-only&quot;,
+      &quot;officialClassification&quot;: null,
+      &quot;officialClassificationStatus&quot;: &quot;unknown&quot;,
+      &quot;source&quot;: &quot;Authored fictional proposal fixture; not a classifier result.&quot;,
+      &quot;mustNotUseOutsideScenario&quot;: true
+    },
+    {
+      &quot;scenarioId&quot;: &quot;fictional-aman-luxury-demo-not-fact&quot;,
+      &quot;hotelId&quot;: &quot;aman-new-york&quot;,
+      &quot;fictional&quot;: true,
+      &quot;categoryId&quot;: &quot;luxury&quot;,
+      &quot;classificationStatus&quot;: &quot;fictional-scenario-only&quot;,
+      &quot;officialClassification&quot;: null,
+      &quot;officialClassificationStatus&quot;: &quot;unknown&quot;,
+      &quot;source&quot;: &quot;Hypothetical demo overlay only; real reference classification remains unverified.&quot;,
+      &quot;mustNotUseOutsideScenario&quot;: true
+    }
+  ],
+  &quot;proposedCoverageContract&quot;: {
+    &quot;notice&quot;: &quot;Field descriptions, not a populated live record or approved schema.&quot;,
+    &quot;articleIdentity&quot;: &quot;Reviewed canonical URL or stable article ID, retaining original URL evidence.&quot;,
+    &quot;publisherBrandId&quot;: &quot;Stable attributed brand ID, never parent group or inferred from domain alone.&quot;,
+    &quot;hotelId&quot;: &quot;One confirmed hotel ID per coverage link; multi-hotel article has multiple explicit links.&quot;,
+    &quot;topicIds&quot;: &quot;May be empty if unknown; never used to narrow repeat exclusion.&quot;,
+    &quot;originalPublishedAt&quot;: &quot;Offset-bearing timestamp if verified, else null.&quot;,
+    &quot;canonicalOriginalPublishedDate&quot;: &quot;Verified canonical calendar date if known, else null.&quot;,
+    &quot;sourceTimezone&quot;: &quot;Source timezone for date-only evidence, else null and review.&quot;,
+    &quot;dateEvidence&quot;: &quot;Original publication source and verification status, not receipt/discovery/update.&quot;,
+    &quot;identityStatus&quot;: &quot;confirmed or unresolved&quot;,
+    &quot;observations&quot;: &quot;Preserved source records and conflicts.&quot;,
+    &quot;historyCertification&quot;: &quot;Audited brand-hotel scope, covered date range through evaluation date, checked instant and unresolved-record status.&quot;,
+    &quot;assignments&quot;: &quot;Separate records with commitment ID, brand ID, hotel IDs, slot ID, topics, status and due date.&quot;
+  },
+  &quot;fictionalCoverageExamples&quot;: [
+    {
+      &quot;scenarioId&quot;: &quot;cross-topic-recent&quot;,
+      &quot;fictional&quot;: true,
+      &quot;publisherBrandId&quot;: &quot;design-dispatch&quot;,
+      &quot;hotelId&quot;: &quot;mercer-house&quot;,
+      &quot;articleIdentity&quot;: &quot;https://design-dispatch.example/mercer-boutique&quot;,
+      &quot;topicIds&quot;: [
+        &quot;boutique&quot;
+      ],
+      &quot;originalPublishedAt&quot;: &quot;2026-10-12T12:00:00-04:00&quot;,
+      &quot;canonicalOriginalPublishedDate&quot;: &quot;2026-10-12&quot;,
+      &quot;sourceTimezone&quot;: &quot;America/New_York&quot;,
+      &quot;identityStatus&quot;: &quot;confirmed-for-fictional-scenario&quot;,
+      &quot;historyCompleteForScenario&quot;: true,
+      &quot;candidateTopicId&quot;: &quot;architecture&quot;,
+      &quot;expectedDecision&quot;: &quot;Not eligible&quot;
+    },
+    {
+      &quot;scenarioId&quot;: &quot;unknown-original-date&quot;,
+      &quot;fictional&quot;: true,
+      &quot;publisherBrandId&quot;: &quot;design-dispatch&quot;,
+      &quot;hotelId&quot;: &quot;mercer-house&quot;,
+      &quot;articleIdentity&quot;: &quot;https://design-dispatch.example/mercer-unknown-date&quot;,
+      &quot;topicIds&quot;: [],
+      &quot;originalPublishedAt&quot;: null,
+      &quot;canonicalOriginalPublishedDate&quot;: null,
+      &quot;sourceTimezone&quot;: null,
+      &quot;urlReceivedAt&quot;: &quot;2026-12-01T12:00:00Z&quot;,
+      &quot;identityStatus&quot;: &quot;confirmed-for-fictional-scenario&quot;,
+      &quot;historyCompleteForScenario&quot;: false,
+      &quot;candidateTopicId&quot;: &quot;architecture&quot;,
+      &quot;expectedDecision&quot;: &quot;Needs review&quot;
+    }
+  ]
+}</pre></details></article><footer>Prepared 7 December 2026 · Specification review only · No changes to matching, curation or allocations</footer></main></body></html>

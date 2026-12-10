@@ -1,0 +1,46 @@
+.db-hotel-hero { min-width:0; width:100%; }
+.db-hotel-hero-image {
+  position:relative;
+  height:clamp(240px,28vw,350px);
+  min-height:230px;
+  overflow:hidden;
+  margin:0;
+  border:1px solid #d8d8e2;
+  border-radius:11px;
+  background:#eceeff;
+  touch-action:pan-y;
+}
+.db-hotel-hero-image > .hd-image,
+.db-hotel-hero-image > .hd-image-fallback {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.db-hotel-hero-image figcaption {
+  position:absolute;z-index:1;bottom:0;inset-inline:0;padding:12px 16px;color:#fff;
+  background:linear-gradient(transparent,#161a41e8);font-size:14px;line-height:1.4
+}
+.db-hotel-hero-controls {position:absolute;z-index:2;inset-inline:14px;top:50%;display:flex;align-items:center;justify-content:space-between;transform:translateY(-50%);pointer-events:none}
+.db-hotel-hero .db-hero-arrow {
+  display:grid;width:48px;height:48px;place-items:center;border:1px solid #ffffffb8;border-radius:50%;
+  color:#161a41;background:#fffffff2;box-shadow:0 2px 9px #161a4126;pointer-events:auto;
+  transition:background-color .16s ease,transform .16s ease
+}
+.db-hotel-hero .db-hero-arrow:hover {background:#fff;transform:scale(1.04)}
+.db-hotel-hero .db-hero-arrow:active {transform:scale(.97)}
+.db-hotel-hero .db-hero-arrow svg {width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.db-hero-counter {
+  position:absolute;left:50%;min-width:62px;padding:7px 12px;border:1px solid #ffffff66;border-radius:999px;
+  color:#fff;background:#161a41c9;font:600 14px/1.2 var(--font-label,"Space Grotesk",sans-serif);
+  text-align:center;transform:translateX(-50%);pointer-events:auto
+}
+.db-hero-pager {display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;padding-top:3px}
+.db-hotel-hero .db-hero-dot {display:grid;width:44px;height:44px;place-items:center;border:0;border-radius:50%;background:transparent}
+.db-hero-dot span {width:12px;height:12px;border:1px solid #4052ff80;border-radius:50%;background:#4052ff24;transition:background-color .16s ease,transform .16s ease}
+.db-hero-dot[aria-pressed="true"] span {background:#4052ff;transform:scale(1.15)}
+.hd-image-fallback {display:grid;place-items:center;background:linear-gradient(135deg,#273448,#353e77);color:#fff;text-align:center}
+.hd-image-fallback span {padding:16px;font-size:14px}
+@media (max-width:767px) {
+  .db-hotel-hero-image {height:clamp(190px,55vw,240px);min-height:0}
+  .db-hotel-hero-controls {inset-inline:10px}
+  .db-hotel-hero .db-hero-arrow {width:44px;height:44px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .db-hotel-hero .db-hero-arrow,.db-hero-dot span {transition:none}
+}

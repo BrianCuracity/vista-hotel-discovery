@@ -1,0 +1,104 @@
+.cr-reference-mid-size .cr-mid-label {
+  padding: 10px 24px;
+  background: var(--indigo-light);
+  color: var(--indigo-dark);
+  font-size: 12px;
+}
+
+.cr-reference-mid-size .cr-reference-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cr-reference-mid-size .cr-reference-card {
+  min-height: 224px;
+  grid-template-columns: minmax(132px, 39%) minmax(0, 1fr);
+}
+
+.cr-reference-mid-size .cr-reference-photo {
+  min-height: 224px;
+}
+
+.cr-reference-mid-size .cr-reference-photo .hd-card-save {
+  top: 9px;
+  right: 9px;
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  min-height: 38px;
+}
+
+.cr-reference-mid-size .cr-reference-copy {
+  gap: 5px;
+  padding: 13px 14px;
+}
+
+.cr-reference-mid-size .cr-reference-topic {
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.cr-reference-mid-size .cr-reference-copy h2 {
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.cr-reference-mid-size .cr-reference-location {
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.cr-reference-mid-size .cr-reference-angle {
+  margin-top: 4px;
+  padding: 4px 0 4px 8px;
+}
+
+.cr-reference-mid-size .cr-reference-angle > span {
+  font-size: 9px;
+}
+
+.cr-reference-mid-size .cr-reference-angle p {
+  margin-top: 3px;
+  font-size: 11px;
+  line-height: 1.4;
+  -webkit-line-clamp: 4;
+}
+
+@media (max-width: 960px) {
+  .cr-reference-mid-size .cr-reference-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .cr-reference-mid-size .cr-reference-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .cr-reference-mid-size .cr-reference-card {
+    min-height: 206px;
+    grid-template-columns: minmax(130px, 38%) minmax(0, 1fr);
+  }
+
+  .cr-reference-mid-size .cr-reference-photo {
+    min-height: 206px;
+  }
+
+  .cr-reference-mid-size .cr-reference-copy {
+    padding: 12px 13px;
+  }
+
+  .cr-reference-mid-size .cr-reference-topic {
+    font-size: 15px;
+  }
+
+  .cr-reference-mid-size .cr-reference-copy h2 {
+    font-size: 16px;
+  }
+
+  .cr-reference-mid-size .cr-reference-angle p {
+    font-size: 11px;
+    -webkit-line-clamp: 3;
+  }
+}

@@ -1,0 +1,11 @@
+.browse-view-picker {display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px 12px;font:14px/1.5 var(--font-body,"Inter",sans-serif);color:#4b4949}
+.browse-view-picker>div {display:flex;flex-wrap:wrap;justify-content:center;gap:2px;background:#f4f4f8;border:1px solid #d8d8e2;padding:4px;border-radius:24px;max-width:100%}
+.browse-view-picker button {border:0;border-radius:999px;min-height:44px;padding:8px 16px;color:#4b4949;background:transparent;font:16px/1.4 var(--font-body,"Inter",sans-serif);cursor:pointer}
+.browse-view-picker button[aria-pressed=true] {background:#4052ff;color:white}
+.browse-view-picker button:focus-visible {outline:3px solid #4052ff;outline-offset:3px}
+.co-browse-toolbar {display:flex;justify-content:flex-end;margin:0 0 20px}
+@media(max-width:600px) {
+  .browse-view-picker {justify-content:flex-start;width:100%}
+  .browse-view-picker>div {border-radius:18px}
+  .browse-view-picker button {padding-inline:12px}
+}

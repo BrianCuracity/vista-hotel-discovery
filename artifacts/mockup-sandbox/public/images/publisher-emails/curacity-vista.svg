@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 747 153" width="747" height="153" role="img" aria-label="Curacity VISTA">
+  <g fill="none" stroke="#000" stroke-width="7" stroke-linejoin="miter" stroke-linecap="square">
+    <polyline points="62,10 16,76.5 62,143"></polyline>
+    <polyline points="62,26 32,76.5 62,127"></polyline>
+    <polyline points="62,42 48,76.5 62,111"></polyline>
+  </g>
+  <text x="135" y="118" font-family="Poppins, sans-serif" font-weight="700" font-size="96" letter-spacing="-2" fill="#000">Curacity</text>
+  <text x="567" y="102" font-family="Poppins, sans-serif" font-weight="700" font-size="52" letter-spacing="3" fill="#B4B4B4">VISTA</text>
+</svg>

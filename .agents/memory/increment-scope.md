@@ -1,0 +1,16 @@
+---
+name: Hotel-topic increment boundary
+description: Curated publisher opportunities, supplied lift ordering, and later lift derivation
+---
+
+The user approved one increment for the current discovery workflow: the full deck, regional map, and topic picker converge on the same in-session review and shortlist outcome. The story persona is a **publisher or content creator**, not an internal presenter; the purpose is to see hotel-and-topic opportunities their publishing brand might write about. Avoid calling those opportunities "research candidates" or framing their value as excluding another publisher's pairings. A hotel–topic opportunity is **curated for a particular publisher**, not calculated through weighted publisher matching. The review deck orders those curated opportunities by **supplied estimates of potential recommendation lift**, highest first, for the publisher–hotel–topic combination. Every curated opportunity requires a supplied estimate; missing input must not silently fall back to another order. Deriving lift from competitive position belongs in a later, separate increment. Preloaded curation and supplied estimates are sufficient for the current increment; an in-app curation interface and editorial criteria in publisher profiles are not required. The project is intended to exercise the development pipeline through a real PR.
+
+**Why:** The older Coda brief and prototype diverged, and the user clarified that prioritizing hotel upside is distinct from predicting publisher fit. They chose supplied lift estimates now and calculation later. They confirmed that Curacity supplies publisher-specific curated sets for the first increment, with automated matching later. They also clarified that the publisher-facing story should describe relevant opportunities, not an internal previewer's task or an implied matching algorithm.
+
+**How to apply:** Require publisher-specific curated opportunity sets and lift-ordered deck presentation; reject incomplete input rather than inventing an estimate or a fallback rank. Do not invent publisher interest scores or calculate lift in this increment. Use preloaded curation and a basic publisher identity; do not require editorial criteria or a new admin interface in this increment. Publisher profiles may evolve later. Keep publisher eligibility stories separate from region/topic navigation and the card's information hierarchy. Make story test fixtures explicitly artificial, not claims about real publisher-hotel suitability.
+
+The first PR may establish a publisher-specific landing space using the existing **preview identity**; actual publisher sign-in is deferred. Do not describe a selected preview publisher as authenticated or "logged in."
+
+**Why:** The user wants an independently reviewable first PR with a personalized entry point, while explicitly choosing preview identity first and sign-in later.
+
+**How to apply:** Give the preview home an honest identity indicator and route to opportunities without showing hotel content on the landing page. If curated opportunities have not been supplied, show an accurate empty state rather than unrelated hotel pairings or invented matches.

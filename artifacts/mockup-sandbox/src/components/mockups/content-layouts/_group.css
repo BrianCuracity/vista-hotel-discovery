@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap");
+@import "./_shared/discovery.css";
+@import "./_shared/content.css";
+
+.content-layouts-group {
+  --font-body: "Inter", sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-label: "Space Grotesk", "Inter", sans-serif;
+  --radius-card: 15px;
+  --radius-control: 9px;
+  --radius-pill: 999px;
+  --indigo: #4052ff;
+  --indigo-hover: #3647e8;
+  --indigo-dark: #2c3bc2;
+  --indigo-light: #eceeff;
+  --orange: #ff8515;
+  --destructive: #ff3b2f;
+  --success: #5db85b;
+  --paper: #fff;
+  --alt: #fafafa;
+  --line: #d8d8d8;
+  --muted: #4b4949;
+  --shadow: 0 4px 16px rgba(0, 0, 0, .15);
+  min-height: 100dvh;
+  color: #000;
+  background: #fff;
+  font-family: var(--font-body);
+  font-synthesis: none;
+}
+
+.content-layouts-group *,
+.content-layouts-group *::before,
+.content-layouts-group *::after { box-sizing: border-box; }
+
+.content-layouts-group .hd-app {
+  min-height: 100dvh;
+  color: #000;
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

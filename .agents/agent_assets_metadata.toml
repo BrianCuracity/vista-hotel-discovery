@@ -1,0 +1,66 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "5iOgkC9AVlD3WSCPLxVU4"
+uri = "file://attached_assets/generated_audio/discovery-bed.mp3"
+type = "audio"
+title = "generated_music"
+description = "Generated music: Original instrumental bed for an elegant 32-second editorial product explainer. Light warm marimba/plucked synth motif, soft electric piano chords, clean unobtrusive beat, subtle upl…"
+logical_id = "d1389bc9-c281-4f67-b977-a1f4a4f0bf4c"
+
+[[outputs]]
+id = "LDoPgGyZk9F9Lj7EYf47x"
+uri = "file://attached_assets/generated_videos/curacity-hotel-topic-discovery.mp4"
+type = "video"
+title = "Hotel-topic discovery — animated project video"
+description = "32-second 16:9 animated explainer with original graphics, captions, and instrumental music. Covers the deck, three discovery paths, and shared shortlist."
+logical_id = "4396be70-9a63-4570-91e6-4a070112f93c"
+content_hash = "sha256:897cb690b23ccdf6caaf538a2b7d4627e8365e8d9b805d938beb9667ba284c0b"
+size = 17744970
+mtime_ms = 1790278813502
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:5bace21e-5d96-4f69-ba48-d2e88161d429/4396be70-9a63-4570-91e6-4a070112f93c/5990b689-dcb6-47a7-8010-58fa1535b115"
+storage_version_token = "1790278843841384"
+content_type = "video/mp4"
+
+[[outputs]]
+id = "TQszvQVFHT2iBusdkscQf"
+uri = "file://generated-artifacts/claimed-activation-drawer.png"
+type = "image"
+title = "Claimed activation — drawer example"
+description = "Sample Mercer House / Fine Dining activation, committed to Luxury Columnist with a November 23, 2026 delivery date. Captured from the live UI using isolated example data."
+logical_id = "0d327586-2703-4ba9-acc2-f59d91f6f79c"
+content_hash = "sha256:49d8e0910648052e59104fe34235c351b983640f6aecdc926d96c18e7d2df844"
+size = 39030
+mtime_ms = 1793817688032
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:5bace21e-5d96-4f69-ba48-d2e88161d429/0d327586-2703-4ba9-acc2-f59d91f6f79c/636a0634-d64f-420f-baca-6fc7ae24fe92"
+storage_version_token = "1793817763899656"
+content_type = "image/png"
+
+[[outputs]]
+id = "QHcZhI7DGih3MMlbQQKdI"
+uri = "file://generated-artifacts/published-activation-drawer.png"
+type = "image"
+title = "Published activation — drawer example"
+description = "Sample published activation showing the publisher, recorded launch date, and article URL. Captured from the live UI using isolated example data."
+logical_id = "9d940edd-643e-4e1b-b368-f738dd947aea"
+content_hash = "sha256:cd9301bf8829451a4a90340011d36205879895a408eef33516809043a0310152"
+size = 42461
+mtime_ms = 1793817697800
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:5bace21e-5d96-4f69-ba48-d2e88161d429/9d940edd-643e-4e1b-b368-f738dd947aea/7538a3d9-caf5-455e-9097-4d15e6eae0bc"
+storage_version_token = "1793817764751585"
+content_type = "image/png"
+
+[[outputs]]
+id = "an1CGvnONMlKcMjIGIQM_"
+uri = "file://docs/publisher-matching-v1.html"
+type = "html"
+title = "Version 1 publisher matching proposal"
+description = "Open the proposal, seven fictional publisher profiles, matching rules, and worked example outputs. This is a document, not a running algorithm."
+logical_id = "9fd4d5c1-70e3-4742-805d-6fef495aaa0d"
+content_hash = "sha256:477ec2d4ba776e83fb8f4a91a5714d83cfb48125e1ff392266e735ab7de5f841"
+size = 58909
+mtime_ms = 1796660714828
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:5bace21e-5d96-4f69-ba48-d2e88161d429/9fd4d5c1-70e3-4742-805d-6fef495aaa0d/8e82f7cf-73c7-4cc7-a402-c3242a2ee74d"
+storage_version_token = "1796660790407224"
+content_type = "text/html"

@@ -1,0 +1,135 @@
+.inline-preview {
+  min-height: 100dvh;
+  padding: 22px;
+  background: var(--alt);
+}
+
+.inline-preview .inline-hero {
+  min-height: 0;
+  height: 204px;
+  margin: 0;
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+  box-shadow: none;
+}
+
+.inline-preview .inline-hero::after {
+  background: linear-gradient(90deg, rgba(0, 0, 0, .68), rgba(0, 0, 0, .12));
+}
+
+.inline-preview .inline-copy {
+  max-width: 100%;
+  padding: 22px 26px;
+}
+
+.inline-preview .inline-copy .hd-eyebrow {
+  margin-bottom: 10px;
+  font-size: 9px;
+}
+
+.inline-preview .inline-copy h1 {
+  margin-bottom: 7px;
+  font-size: clamp(28px, 5vw, 40px);
+  line-height: 1.08;
+}
+
+.inline-preview .inline-location {
+  color: var(--paper);
+  font-size: 12px;
+}
+
+.inline-actions {
+  display: grid;
+  gap: 0;
+  padding: 8px 25px;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  background: var(--paper);
+}
+
+.inline-action-row {
+  display: grid;
+  grid-template-columns: minmax(190px, 220px) minmax(0, 1fr);
+  align-items: center;
+  gap: 20px;
+  padding: 17px 0;
+}
+
+.inline-action-row + .inline-action-row {
+  border-top: 1px solid var(--line);
+}
+
+.inline-action-row .hd-primary-button,
+.inline-action-row .hd-save-detail {
+  width: 100%;
+  min-height: 48px;
+  white-space: normal;
+  text-align: center;
+}
+
+.inline-action-row .hd-primary-button {
+  padding: 0 15px;
+}
+
+.inline-action-row .hd-save-detail {
+  border: 1px solid var(--indigo);
+  background: var(--paper);
+  color: var(--indigo-dark);
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
+.inline-action-row .hd-save-detail:hover {
+  background: var(--indigo-light);
+  border-color: var(--indigo);
+}
+
+.inline-description {
+  max-width: 290px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.inline-status {
+  min-height: 20px;
+  margin: 13px 2px 0;
+  color: var(--indigo-dark);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.inline-status:empty {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .inline-preview {
+    padding: 14px;
+  }
+
+  .inline-preview .inline-hero {
+    height: 174px;
+  }
+
+  .inline-preview .inline-copy {
+    padding: 20px;
+  }
+
+  .inline-actions {
+    padding: 4px 18px;
+  }
+
+  .inline-action-row {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    padding: 15px 0;
+  }
+
+  .inline-description {
+    max-width: none;
+    font-size: 11px;
+  }
+}

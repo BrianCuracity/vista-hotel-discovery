@@ -1,0 +1,142 @@
+topic_id,topic_name,category_id,category_name
+bc392adf-a607-4284-9474-f2287954871e,Boutique Hotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+9d2a2264-29ff-4d53-aeb9-c15d3ad09f90,Design Hotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+d6e6ba50-4849-44ec-8b42-50fd02ffc5f5,Historic Hotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+971207b4-fc4f-402f-bb55-d2dfafb51247,Casino Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+0f05c231-fac8-464b-a5ce-9f39a8b72166,Unique Stays,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+46a1c8e7-9c34-443a-808c-4e97942b564b,Glamping,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+93923093-71cc-4bca-ae05-eb130b1ffd56,Private Villas,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+e99f43b1-8985-4407-bbf9-861945cacaaf,Extended-Stay Hotels & Aparthotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+cb1d80e5-ad51-404d-9cb2-205f729004b3,Safari Lodges,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+0e7e8137-3dc5-4fdc-9257-af6ae29ff419,Pop-Culture & Themed Hotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+6a2732ab-da69-4521-903e-3379e8d37c8d,Eco-Friendly Hotels & Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+15527bb5-6a9e-4cc9-9f32-00fd5e21f57d,Luxury Hotels & Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+21a68060-3c93-4bef-a9eb-fd6efae4a268,Affordable Luxury Hotels & Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+e38325d4-c4b3-4482-bf21-a09d2c8280cc,All-Inclusive Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+8178c346-9cb8-46a4-90b2-4c2f9dceb472,Hotels & Hostels on a Budget,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+1e58065e-ab32-4404-8120-055cf472c7f2,Adults-Only Hotels & Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+5eb0cd0c-94b8-405f-a777-dc4836d49607,Family-Friendly Hotels & Resorts,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+27ef6130-ca3f-4645-a0f9-838acf881bf5,Pet-Friendly Hotels,05a801d7-e1d1-4072-a833-14fd1130453e,Hotel & Accommodation Types
+9c8a947c-c940-4259-ad5a-debc42b6c70a,Accessible Hotels,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+03daee5f-e574-4cab-b94d-d651c14d1a1c,LGBTQ+ Friendly Hotels & Resorts,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+6c13ae7a-ae68-403d-9fd2-710d7e1e802f,Sober-Friendly Hotels & Resorts,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+b4f63928-924c-4e2c-a956-9000ecf5e47f,Family Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+65f934ec-8362-40dd-9e40-c6299f8cc123,Multigenerational Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+8cf6eb14-fe09-4338-a7b6-0a390172025d,Solo Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+66cf6f38-7f4b-456d-8d70-e7601a83b642,Girls' Trips,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+01ce62a6-eae9-42b7-9e6a-34b0e1a39b06,Bachelor & Bachelorette Trips,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+8fee19d0-15eb-4628-a79a-28370b0a5340,Group Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+5fc032b7-3aae-455e-a40a-d76e64b43222,Business Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+b679bec9-995d-43ec-9abf-decd457b5cbe,Bleisure Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+cc074922-0093-4994-8d1e-021ce96deb0e,Digital Nomad Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+558974bd-6a16-473d-8034-54da4875fed0,Corporate Retreats,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+8bc448fd-a20c-4458-b722-03cb4ce454aa,Sports Fan Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+577960b4-8dd4-4eb3-b527-c309bb7a44e9,Concert & Festival Travel,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+6c63ccb5-27b5-4a54-a817-e6c8a7991647,Road Trips,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+6efb4285-483c-455c-b705-31beec42831d,Weekend Getaways,15738f75-8a17-49a4-bc89-9262c7b5d58c,Traveler & Trip Types
+987d8130-6014-43fa-896e-14a162560ee0,Honeymoons,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+26d95dd9-628c-4eb5-b9f7-cedd5a4dd78d,Babymoons,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+0c984a37-8e46-4eca-97cf-eef1cd884c9a,Anniversary Trips,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+ef676b64-dc0b-47a3-85d5-3e2d5f447788,Engagement Trips,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+67416dc2-87f6-4211-adac-8350f0617879,Destination Weddings,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+b44b5ff4-7359-46d8-8c9d-6c0a0d6ae98b,Family Reunions,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+d0d45c2e-f092-4f2b-ad1d-3c5c3d678edc,Milestone Birthday Trips,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+e5941b7f-8112-455b-a107-2e120a71af32,Romantic Getaways,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+6fa6e718-3ae3-43c7-83fc-dd17a218c4b4,Graduation Trips,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+f6ae4894-da9f-4059-b986-1916be3892cf,Retirement Trips,fcce4a19-88ef-41f9-88b4-f53f4f918fe4,Occasions & Romantic Travel
+800c4994-6a9e-4cc8-80cb-2052aa89ff45,Airport Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+33d06985-bd34-44f9-8d88-769748bb6376,Beachfront Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+d397e35b-7494-421a-b641-e7c95ac35ddc,Oceanfront Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+afe40fba-b052-41de-bd52-52060fbcbc7e,Marina Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+ecb0a384-478b-40e2-9809-2897fa841e6a,Hotels near National Parks,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+401a0910-7171-45b3-9596-a26de58aa00c,Hotels near Cultural Attractions,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+5acc3a57-152e-4376-bb7c-96dac32b7cf3,Hotels near Live Music Venues,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+80f22013-a03a-46c6-a328-f823e85974fb,Hotels near Shopping,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+a6b671c6-eed2-4283-9108-392db8a5c5e6,Hotels near Luxury Shopping,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+518c4ee9-046c-4b58-9f02-8bb8230bbd40,Hotels near Racetracks,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+c0899395-0c3d-44ed-b4a8-69bb7908c855,Wine Country Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+a84f4896-9f1f-4207-85f0-748fb45de870,Whiskey Trail Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+f4db0ac3-9153-4b89-aa09-d1e542ada12a,Off-the-Beaten-Path Hotels,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+331a20c0-08e7-41f7-a07f-90d67e5b352b,Secluded Hotels & Resorts,c58c4ed5-6f77-46bf-b6f1-8f8040b98ed2,Location & Surroundings
+a7003337-a1e1-49ac-860b-02311a682c42,Ski Hotels & Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+1d2da662-76a3-4f53-859b-183fa98bcfb6,Ski-in/Ski-Out Hotels,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+8dbcd6f1-f7d7-44b3-a7ad-bf0cb4b9e6d1,Golf Hotels & Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+603f8fcc-8107-4447-877c-ead98fccb40a,Hotels near Hiking Trails,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+47329f7c-b6c9-4659-a2aa-5909ed945962,Surfing Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+61a229de-acbe-453d-a4a5-a86d14bac0d3,Diving Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+e1527157-9363-4373-a04e-43629ffe0f6e,Fishing Lodges & Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+7b09fc0f-3d37-4346-9356-d305d3f261b6,Stargazing Hotels & Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+720d04a8-7463-4b53-90ea-815e5707502b,Adventure Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+68d8bf81-6204-42c3-be0a-c407df910341,Theme Park Hotels,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+a9c0e305-4175-4575-9a13-22849dc873ac,Water Park Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+54cfd911-b49d-478c-a3ee-3f4af9cb9734,Equestrian Resorts,54d9390e-56fd-45c9-854c-9b674b9f8761,Activities & Recreation
+6971c902-09ec-48d4-8599-0e2e7aa1abd1,Hotels & Resorts with Fine Dining,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+7ac744e7-6fe8-49b8-800b-c88f027ff704,Hotels with Michelin-Starred Dining,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+ddc8d8a5-17f8-4966-a5c4-ddfc094e9bb1,Hotels with Notable Seafood Dining,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+d94eb60e-6ba8-4790-805d-debb189bbd99,Hotels with Chef-Led Experiences,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+6d692e7d-4ae3-465d-9b13-2a7b846b9db7,Hotels with Wine Programs,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+b944acc8-2562-44f3-8f0d-1a5c2d997866,Hotels with Cooking Classes,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+d42af352-17c5-4879-b225-42b0945e3b29,Brewery Hotels,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+132fdb64-9a09-4ce6-ab1a-e02614afb759,Hotels with Nightclubs,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+4944d839-2301-4394-8fe1-1a28299b2c65,Hotels with Cocktail & Speakeasy Bars,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+702320cd-8243-47ef-84c0-a69b6fba2af9,Hotels with Rooftop Bars,8765314d-bfc9-4dff-b305-aa36f7fd4829,"Dining, Drinks & Nightlife"
+40fa0744-2b28-4d18-a0ba-7a08bda461f1,Spa Hotels & Resorts,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+1628a878-033e-47aa-b60d-b04a52582056,Yoga & Meditation Retreats,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+d10e2514-0606-4343-8396-89a730fa8ab4,Fitness & Wellness Resorts,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+1def956c-4f44-45a9-aae5-0dbedfcf8219,Hot Springs Resorts,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+ce08d853-a3de-49e3-b97d-78c1183e860a,Silent Retreats,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+da7e3c67-7f53-4eaf-a2f1-d194b879a64a,Medical & Detox Resorts,0edb79f2-949a-4166-9754-f7444a410a59,Wellness & Retreats
+9063b916-6104-4381-a20c-42069ab7c205,Hotels with Notable Pools,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+f5c7e523-a70a-471c-bf6d-dabbadc7d596,Ocean-View Hotels,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+9c2a51b1-42e0-4c7d-93cc-814e23abec96,Mountain-View Hotels,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+691843a7-459a-42c3-8a9e-f2c2583c3297,Hotels with City Skyline Views,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+ecf1c49f-0462-4e91-89db-18f4563e8b47,Lake-View Hotels,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+6ce5d350-418e-4818-a0c3-63244e1e3e60,Hotels with Butler Service,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+ca021dbc-3155-4120-b9d8-317080dc637b,Hotels with Art Collections & Programs,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+81bc9bc4-6167-4dbb-8d4d-1bafe5af1adc,Hotels with Sleep Programs,43179e28-af7a-4b30-98b6-7c7ba6e72c7e,"Property Amenities, Views & Services"
+98b009a2-dc86-4b45-b0b9-3a92934047c8,Hotel Suites,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+a45ef37c-5a23-41b3-9e9b-864e531cd340,Rooms with Private Balconies,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+5220c647-e8c0-45f8-9116-7d3f2923c227,Rooms with Private Plunge Pools,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+172d7f38-71d0-4af2-8475-2ee583c0349a,Rooms with Kitchens,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+e4c878a2-abe7-4113-99db-1c9f3ecf5c93,Spacious Hotel Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+97309607-cbce-40ef-8da3-cd0f476a9326,Connecting Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+41cd4db3-0c1d-460f-a7cc-0b1b8711fb11,Multi-Room Family Suites,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+805a1a89-5849-4419-bc42-281e15debb1b,Loft & Duplex Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+b05631b3-d091-4725-bd88-81b7bc2dcd0d,Overwater Bungalows,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+95b35860-4146-465b-a38f-7529739b8def,Swim-Up Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+3f752590-dc82-4355-af0d-7a2c358dfe73,Ocean-View Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+a9c9ef2c-7da7-442c-b753-210d7c59051e,Rooms with Private Outdoor Showers,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+4c2fd62e-609e-4e24-8802-6d940d6cc7d2,Rooms with Fireplaces,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+ea9f3461-0f43-479b-a843-ee0f6977cefe,Rooms with Soaking Tubs,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+2f5b07ff-917a-4bc9-bc2a-1ac704e47696,Smart Hotel Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+3861f3a4-0c83-4efe-a064-f7372b728701,Rooms with Premium Bedding,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+c552710f-68fe-4efe-9320-68746925b834,In-Room Spa Services,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+2d5e9e97-2d14-4ae1-b625-7886d8610fb3,Bunk Rooms,88c92dc4-af74-40a0-9515-733c97b97e49,Rooms & Suites
+dacf1bb9-e41b-4502-8af8-4e485eddeea7,Hotel Conference & Meeting Spaces,f1713c89-3330-4573-b177-5dafc33cc37a,"Meetings, Weddings & Group Events"
+ef88bfaa-3abf-4070-b2f5-89e237136e6e,Hotel Garden & Outdoor Event Venues,f1713c89-3330-4573-b177-5dafc33cc37a,"Meetings, Weddings & Group Events"
+94b644f1-2ffd-417a-aa6c-1d2f9afe6fc2,Hotel Wedding Venues,f1713c89-3330-4573-b177-5dafc33cc37a,"Meetings, Weddings & Group Events"
+0f672d42-b81d-45f0-bc9c-e0b490d9cde0,Hotel Group & Incentive Programs,f1713c89-3330-4573-b177-5dafc33cc37a,"Meetings, Weddings & Group Events"
+72183e1b-7c6e-4715-856e-03266e2c1df1,New Hotel Openings,94c95aab-8b26-4b48-9185-f2a29c9ca628,Hotel News & Changes
+6f783a6b-3b02-4880-a71a-d4a9fb19ac8f,Hotel Renovations,94c95aab-8b26-4b48-9185-f2a29c9ca628,Hotel News & Changes
+d9770749-3e77-4170-adb7-9d9954d59df3,Hotel Rebrands,94c95aab-8b26-4b48-9185-f2a29c9ca628,Hotel News & Changes
+65904cb0-6ade-4989-b32e-a6930fd41ef8,Luxury Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+1ec134b3-8e5b-4043-a94e-344751e50cb2,Expedition Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+84d94421-5ead-4ebf-9fb3-8d4beb6fed09,Small-Ship Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+8242dfd9-5e51-4ba1-9729-2d5b5bb85735,River Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+76604ce1-da7d-46b9-b8d2-c975e65ef8da,Mega-Ship Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+7fd23d62-b232-4a7c-9c66-a4bc6d66ff02,Sailing & Yacht Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+dd9d3ed1-d610-4241-a143-eae7d83dd247,Themed Cruises,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+6a76f63c-c38c-47bf-9600-d60d4d021987,Cruise Shore Excursions,89066649-7f26-4f9b-b54d-5716cf4fd947,Cruise Types & Itineraries
+d1db2461-688b-4c60-9776-d150602805cf,Adults-Only Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+1b46f541-302a-43ca-9d3b-3b3ce5a7ab7a,Family Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+30ac10f4-7150-4539-8a57-baf473c18281,Solo Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+fd3e9993-3cf6-4915-901f-24cfb5e6ee3f,Multigenerational Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+47426fc1-52dc-4b95-9d1a-cf74ca16a4cc,Girls' Trip Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+ec85d60e-0456-4d9a-abce-013c0e75c379,Bachelor & Bachelorette Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+66cf5c55-6378-4585-a439-98342a9814c1,Party Cruises,f2f5c48f-9e48-4213-a060-63ca59216c0a,Cruise Travelers & Occasions
+391660e5-3c50-4e7f-9968-c3b407bc881a,Cruise Staterooms & Suites,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience
+1dcf62e2-b4e7-4fe9-be38-ac8b503a5f53,Cruise Onboard Dining,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience
+03e6e1c8-239d-4037-b954-7fc61c3591db,Onboard Entertainment & Activities,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience
+6fc52db9-d441-4cd2-957f-50a652de4f33,Cruise Spas & Wellness,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience
+93a2dace-6bb9-48f8-b6ec-ad7c4b614ea6,Cruises with Water Parks & Waterslides,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience
+edb5810b-c9ea-477b-b3ef-8612ea3a8ef2,Cruise Pools & Pool Decks,ee980f38-fbca-4621-ba32-dd8752c7e28f,Cruise Onboard Experience

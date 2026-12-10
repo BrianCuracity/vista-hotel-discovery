@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700;800&family=Space+Grotesk:wght@400;700&display=swap");
+@import "./_shared/discovery.css";
+.topic-discovery-group {
+
+  --font-body: "Inter", sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-label: "Space Grotesk", "Inter", sans-serif;
+  --radius-card: 15px;
+  --radius-control: 9px;
+  --radius-pill: 999px;
+  font-family: var(--font-body);
+  color: #000;
+  background: #fff;
+  font-synthesis: none;
+  --indigo: #4052ff;
+  --indigo-hover: #3647e8;
+  --indigo-dark: #2c3bc2;
+  --indigo-light: #eceeff;
+  --orange: #ff8515;
+  --destructive: #ff3b2f;
+  --success: #5db85b;
+  --paper: #fff;
+  --alt: #fafafa;
+  --line: #d8d8d8;
+  --muted: #4b4949;
+  --shadow: 0 4px 16px rgba(0, 0, 0, .15);
+}
+.topic-discovery-group { min-height:100dvh; line-height:normal; }
+.topic-discovery-group .td-search { margin-bottom: 26px; }
+.topic-discovery-group .td-search label { display:block; margin-bottom:8px; font-size:12px; font-weight:600; }
+.topic-discovery-group .td-search > div { display:flex; flex-wrap:wrap; gap:10px; }
+.topic-discovery-group .td-search input { min-width:0; flex:1 1 240px; min-height:48px; padding:12px 16px; border:1px solid var(--line); border-radius:var(--radius-control); background:var(--paper); }
+.topic-discovery-group .td-search button,
+.topic-discovery-group .td-selection > button,
+.topic-discovery-group .td-empty button { min-height:48px; padding:10px 20px; border:0; border-radius:var(--radius-pill); background:var(--indigo); color:var(--paper); font-weight:600; cursor:pointer; }
+.topic-discovery-group .td-search button[type="button"] { background:var(--indigo-light); color:var(--indigo-dark); }
+.topic-discovery-group .td-domain { display:flex; align-items:center; flex-wrap:wrap; gap:10px; font-size:12px; margin:20px 0; }
+.topic-discovery-group .td-domain select { min-height:44px; max-width:100%; border:1px solid var(--line); border-radius:var(--radius-control); padding:8px; background:var(--paper); }
+.topic-discovery-group .td-domain small { color:var(--muted); }
+.topic-discovery-group .td-topic { width:100%; min-height:74px; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border:1px solid var(--line); border-radius:var(--radius-control); background:var(--paper); text-align:left; cursor:pointer; transition:background .2s; }
+.topic-discovery-group .td-topic:hover, .topic-discovery-group .td-topic[aria-pressed="true"] { background:var(--indigo-light); border-color:var(--indigo); }
+.topic-discovery-group .td-topic > span:first-child { min-width:0; overflow-wrap:anywhere; }
+.topic-discovery-group .td-topic strong { display:block; font-size:14px; line-height:1.5; }
+.topic-discovery-group .td-topic small { display:block; margin-top:4px; font-size:11px; color:var(--muted); }
+.topic-discovery-group .td-topic > span:last-child { color:var(--indigo-dark); }
+.topic-discovery-group .td-selection { margin:20px 0 26px; padding:26px; background:var(--indigo-light); border:1px solid var(--indigo); border-radius:var(--radius-card); }
+.topic-discovery-group .td-selection h2 { font-size:26px; margin-bottom:10px; }
+.topic-discovery-group .td-selection p { font-size:13px; line-height:1.65; }
+.topic-discovery-group .td-selection details { margin-bottom:16px; }
+.topic-discovery-group .td-selection dd { overflow-wrap:anywhere; }
+.topic-discovery-group summary { min-height:44px; padding:12px 0; cursor:pointer; font-size:12px; font-weight:600; color:var(--indigo-dark); }
+.topic-discovery-group summary:focus-visible { outline:3px solid var(--indigo); outline-offset:3px; }
+.topic-discovery-group .td-empty { padding:40px 20px; background:var(--indigo-light); border-radius:var(--radius-card); text-align:center; }
+.topic-discovery-group .td-footer { border-top:1px solid var(--line); margin-top:40px; padding:20px 0; color:var(--muted); font-size:11px; line-height:1.6; }
+.topic-discovery-group .td-naming-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.topic-discovery-group .td-naming-grid article { border:1px solid var(--line); border-radius:var(--radius-control); padding:16px; background:var(--alt); }
+.topic-discovery-group .td-naming dt { font-weight:600; color:#000; margin-top:8px; }
+.topic-discovery-group .td-naming dd { margin:4px 0 12px; overflow-wrap:anywhere; }
+@media (max-width:760px) {
+  .topic-discovery-group .td-naming-grid { grid-template-columns:1fr; }
+}

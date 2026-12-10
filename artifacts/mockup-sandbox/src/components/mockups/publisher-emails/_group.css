@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap");
+
+.publisher-email-review {
+  --pe-ink: #171b3d;
+  --pe-muted: #53576c;
+  --pe-line: #dedfeb;
+  --pe-paper: #fff;
+  --pe-canvas: #f4f4f8;
+  --pe-indigo: #4052ff;
+  --pe-wash: #f0f1ff;
+  box-sizing: border-box;
+  min-height: 100dvh;
+  padding: 28px 16px 40px;
+  background: var(--pe-canvas);
+  color: var(--pe-ink);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.publisher-email-review *,
+.publisher-email-review *::before,
+.publisher-email-review *::after { box-sizing: border-box; }
+
+.publisher-email-meta {
+  width: min(600px, 100%);
+  margin: 0 auto 16px;
+  padding: 15px 18px;
+  border: 1px solid #e0e1eb;
+  border-radius: 8px;
+  background: #fafaff;
+}
+.publisher-email-meta-row { display: grid; grid-template-columns: 94px minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.publisher-email-meta-row + .publisher-email-meta-row { margin-top: 7px; padding-top: 7px; border-top: 1px solid #e7e8f0; }
+.publisher-email-meta-row > span { color: #666a7d; font: 700 10px/1.4 "Inter", sans-serif; letter-spacing: .12em; }
+.publisher-email-meta-row strong,
+.publisher-email-meta-row p { margin: 0; color: var(--pe-ink); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.publisher-email-meta-row strong { font-weight: 700; }
+
+.publisher-email {
+  width: min(600px, 100%);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #e3e4eb;
+  border-radius: 10px;
+  background: var(--pe-paper);
+  box-shadow: 0 10px 34px rgba(29, 34, 82, .07);
+}
+.publisher-email-header {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 34px;
+}
+.publisher-email-logo { display: block; width: 158px; height: auto; }
+.publisher-email-header-label { color: #6d7082; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-align: right; }
+.publisher-email-rule { height: 3px; background: var(--pe-indigo); }
+.publisher-email-content { padding: 37px 42px 32px; }
+.publisher-email-eyebrow,
+.publisher-email-location,
+.publisher-email-date-kicker,
+.publisher-email-confirmation-label,
+.publisher-email-reminder-date {
+  color: #414fc0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.publisher-email-eyebrow { margin: 0 0 15px; }
+.publisher-email h1 {
+  margin: 0 0 18px;
+  color: var(--pe-ink);
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(36px, 7vw, 48px);
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: 1.03;
+}
+.publisher-email-lede { margin: 0; color: var(--pe-muted); font-size: 17px; line-height: 1.65; }
+.publisher-email-lede strong { color: var(--pe-ink); font-weight: 700; }
+
+.publisher-email-opportunities { margin-top: 26px; border-top: 1px solid var(--pe-line); }
+.publisher-email-opportunity { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding: 17px 0 18px; border-bottom: 1px solid var(--pe-line); }
+.publisher-email-opportunity-index { padding-top: 1px; color: #8c90a2; font-family: "Inter", sans-serif; font-size: 17px; }
+.publisher-email-location { margin: 0 0 3px; color: #70748a; font-size: 10px; }
+.publisher-email-opportunity h2 { margin: 0 0 4px; color: var(--pe-ink); font-size: 18px; font-weight: 700; line-height: 1.35; }
+.publisher-email-topic { display: inline-block; color: #414fc0; font-size: 14px; font-weight: 700; line-height: 1.5; }
+.publisher-email-fact { margin: 4px 0 0; color: var(--pe-muted); font-size: 16px; line-height: 1.5; }
+.publisher-email-cutoff { display: grid; grid-template-columns: 8px minmax(0, 1fr); gap: 12px; margin-top: 22px; align-items: start; }
+.publisher-email-cutoff-mark { width: 4px; height: 100%; min-height: 39px; background: #ff8515; }
+.publisher-email-cutoff p { margin: 0; color: var(--pe-muted); font-size: 16px; line-height: 1.55; }
+.publisher-email-cutoff strong { color: var(--pe-ink); }
+
+.publisher-email-cta-wrap { margin-top: 25px; text-align: center; }
+.publisher-email-cta {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px 23px;
+  border: 1px solid var(--pe-indigo);
+  border-radius: 4px;
+  background: var(--pe-indigo);
+  color: #fff !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+}
+.publisher-email-cta:hover { background: #303fdf; text-decoration: none; }
+.publisher-email-cta span { font-size: 20px; line-height: 1; }
+.publisher-email-reassurance { margin: 12px 0 0; color: #666a7d; font-size: 14px; line-height: 1.5; text-align: center; }
+.publisher-email-disclaimer,
+.publisher-email-small-note { margin: 17px 0 0; color: #747789; font-size: 13px; line-height: 1.5; text-align: center; }
+
+.publisher-email-confirmation-label { margin: 0 0 13px; color: #397359; }
+.publisher-email-date-panel {
+  display: grid;
+  gap: 6px;
+  margin-top: 27px;
+  padding: 20px 22px 21px;
+  border-left: 4px solid var(--pe-indigo);
+  background: var(--pe-wash);
+}
+.publisher-email-date-panel .publisher-email-date-kicker { color: #414fc0; }
+.publisher-email-date-panel > strong { color: var(--pe-ink); font-family: "Poppins", Arial, sans-serif; font-size: 28px; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; }
+.publisher-email-date-panel > span:last-child { color: var(--pe-muted); font-size: 16px; line-height: 1.45; }
+.publisher-email-body-copy { margin: 23px 0 0; color: var(--pe-muted); font-size: 16px; line-height: 1.65; }
+.publisher-email-next-step { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 13px; margin-top: 22px; padding: 16px 0 0; border-top: 1px solid var(--pe-line); }
+.publisher-email-step-number { display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid #cfd2f8; border-radius: 50%; color: #414fc0; font-size: 13px; font-weight: 700; }
+.publisher-email-next-step p { margin: 0; color: var(--pe-muted); font-size: 16px; line-height: 1.55; }
+.publisher-email-next-step strong { color: var(--pe-ink); }
+
+.publisher-email-reminder-date { margin: 0 0 13px; color: #747789; font-size: 10px; }
+.publisher-email-reminder-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: center; margin-top: 27px; padding: 19px 21px; border: 1px solid #e0e1f3; background: #f6f6ff; }
+.publisher-email-reminder-panel > div:first-child { display: grid; gap: 5px; }
+.publisher-email-reminder-panel > div:first-child > strong { color: var(--pe-ink); font-family: "Poppins", Arial, sans-serif; font-size: 25px; font-weight: 600; line-height: 1.2; }
+.publisher-email-days-left { display: grid; min-width: 73px; justify-items: center; padding-left: 15px; border-left: 1px solid #d9dbef; }
+.publisher-email-days-left strong { color: var(--pe-indigo); font-family: "Poppins", Arial, sans-serif; font-size: 35px; font-weight: 600; line-height: 1; }
+.publisher-email-days-left span { color: #555a73; font-size: 12px; line-height: 1.4; }
+.publisher-email-reminder-panel > p { grid-column: 1 / -1; margin: 0; padding-top: 11px; border-top: 1px solid #dfe0f0; color: var(--pe-muted); font-size: 16px; line-height: 1.55; }
+.publisher-email-reminder-panel > p strong { color: var(--pe-ink); }
+
+.publisher-email-footer { padding: 20px 34px 22px; border-top: 1px solid var(--pe-line); background: #fbfbfd; text-align: center; }
+.publisher-email-footer p { margin: 0; color: #616579; font-size: 14px; line-height: 1.5; }
+.publisher-email-footer .publisher-email-footer-note { margin-top: 5px; color: #85889a; font-size: 13px; }
+.publisher-email-review-note { width: min(600px, 100%); margin: 12px auto 0; color: #777b8d; font-size: 12px; line-height: 1.4; text-align: center; }
+
+@media (max-width: 520px) {
+  .publisher-email-review { padding: 16px 10px 26px; }
+  .publisher-email-meta { padding: 12px; }
+  .publisher-email-meta-row { grid-template-columns: 76px minmax(0, 1fr); gap: 8px; }
+  .publisher-email-meta-row strong, .publisher-email-meta-row p { font-size: 14px; }
+  .publisher-email-header { min-height: 69px; padding: 15px 20px; }
+  .publisher-email-logo { width: 140px; }
+  .publisher-email-header-label { max-width: 118px; font-size: 9px; }
+  .publisher-email-content { padding: 30px 22px 27px; }
+  .publisher-email h1 { font-size: 39px; }
+  .publisher-email-lede { font-size: 17px; }
+  .publisher-email-opportunity { grid-template-columns: 25px minmax(0, 1fr); gap: 10px; }
+  .publisher-email-date-panel { padding: 17px; }
+  .publisher-email-date-panel > strong { font-size: 26px; }
+  .publisher-email-reminder-panel { padding: 16px; }
+  .publisher-email-reminder-panel > div:first-child > strong { font-size: 22px; }
+  .publisher-email-footer { padding: 18px 20px; }
+}

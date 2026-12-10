@@ -1,0 +1,25 @@
+- [Hotel-photo sourcing](hotel-photo-sourcing.md) — verify exact property identity; official image provenance does not establish reuse rights.
+- [Publisher email examples](publisher-email-examples.md) — use Lotte, Aman, and Walker in email templates; this does not restrict the Mission Control catalog.
+- [Opportunity review design](opportunity-review-design.md) — topic-matched imagery stays; supplied lift priority supersedes hotel interleaving.
+- [Generated media legibility](generated-media-legibility.md) — AI motion graphics may introduce fake UI text even when prompted not to; verify frames and use deterministic labels.
+- [Hotel-topic increment boundary](increment-scope.md) — curated publisher opportunities, supplied lift-ordered deck; derive lift later, no weighted publisher fit.
+- [Requirement and story boundaries](story-boundaries.md) — approval confirms scope, not immediate tickets; split stories only for distinct testable behaviors.
+- [GitHub connection versus repo access](github-repo-access.md) — an active integration does not prove the Git pane or a private repository is accessible.
+- [Curacity brand continuity](curacity-brand-continuity.md) — new layouts and editorial briefs must still follow the saved Curacity design system.
+- [Content workflow decisions](content-workflow-decisions.md) — preview assumes unfinished pieces are awarded; published work is view-only with explicit URL correction.
+- [Post-merge preview readiness](post-merge-preview-readiness.md) — successful setup does not replace a live preview check after dependency replacement.
+- [Browser-test output and Vite](browser-test-output-watching.md) — generated HTML traces can reload the app during tests, even when their directory is Git-ignored.
+- [Modal lifetime verification](modal-lifetime.md) — bonus-dialog visibility needs repeatable open/close checks; native effect-driven opening was intermittent.
+- [Activation record dates](activation-record-dates.md) — refresh date means Last content update, not a future refresh deadline.
+- [Content-type business rules](content-type-business-rules.md) — comparisons have exactly two hotels; guides need a destination; top lists use topic and/or destination.
+- [Topic discovery scale](topic-discovery-scale.md) — design for 150+ topics within about 14 higher-level categories, from the hotel perspective.
+- [Destination geography](destination-geography.md) — regions organize discovery; city/area destinations preferred, with country fallbacks for sparse inventory.
+- [User profile scope](profile-scope.md) — profile stays an out-of-scope placeholder; future information and functionality depend on organizational role.
+- [Annual article entitlements](annual-article-entitlements.md) — tier capacity, bonuses, multi-topic reservations, and staff assignment after publisher interest.
+- [Legacy planning provenance](legacy-provenance.md) — empty fields do not establish system ownership or consent to reopen staff drafts and cancellations.
+- [Browser test runtime](browser-test-runtime.md) — prefer Nix Chromium over downloaded browser binaries with incompatible shared libraries.
+- [Factual reference boundary](factual-reference-boundary.md) — compiled fact sheets are not hotel press kits; preserve neutral facts, honest unknowns, and image-rights limits.
+- [Publisher opportunity presentation](publisher-opportunity-presentation.md) — deadline maintenance stays internal; omit expiry status and competitive-upside insights.
+- [Publisher portfolio scale](publisher-portfolio-scale.md) — monthly publisher funnels must handle 50+ opportunities without hiding the few confirmed assignments.
+- [Hotel commitment pacing](hotel-commitment-pacing.md) — counts assigned/published commitments against the active subscription year, not planned slots or delivery timeliness.
+- [Publisher matching intent](publisher-matching-intent.md) — proposed editorial matching; same-brand hotel coverage excludes all topics for six months, with possible brand overrides.

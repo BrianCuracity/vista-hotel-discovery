@@ -1,0 +1,59 @@
+.etl { min-width:0; }
+.etl-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 20px; }
+.etl-tabs button { min-height:44px; padding:10px 14px; border:1px solid var(--line); border-radius:var(--radius-control); background:var(--paper); color:var(--ink); font:500 14px/1.4 var(--font-body); cursor:pointer; }
+.etl-tabs button[aria-current="page"] { background:var(--indigo-light); border-color:var(--indigo); color:var(--indigo-dark); }
+.etl-tabs button:hover { border-color:var(--indigo); }
+.etl-tabs button:focus-visible,.etl-cta:focus-visible { outline:3px solid var(--indigo); outline-offset:3px; }
+.etl-toolbar { display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; }
+.etl-toolbar strong { font:600 16px/1.4 var(--font-body); }
+.etl-toolbar p { font-size:13px; color:var(--muted); margin:5px 0 0; }
+.etl-toolbar .mp-button { font-size:14px; min-height:44px; }
+.etl-share-status { margin:8px 0; min-height:20px; font-size:14px; color:var(--indigo-dark); }
+.etl-stage { padding:28px 16px 36px; background:#f4f4f8; border:1px solid var(--line); border-radius:var(--radius-card); }
+.etl-meta,.etl-email { width:min(600px,100%); margin:0 auto; box-sizing:border-box; }
+.etl-meta { padding:16px 20px; background:#fafaff; border:1px solid #dedfeb; border-radius:8px; margin-bottom:18px; }
+.etl-meta > div { display:grid; grid-template-columns:85px minmax(0,1fr); gap:12px; }
+.etl-meta > div+div { margin-top:10px; padding-top:10px; border-top:1px solid #dedfeb; }
+.etl-meta dt { font:700 11px/1.5 var(--font-body); letter-spacing:.07em; text-transform:uppercase; color:#666a7d; }
+.etl-meta dd { margin:0; font:500 14px/1.5 var(--font-body); overflow-wrap:anywhere; color:#171b3d; }
+.etl-email { background:white; border:1px solid #dedfeb; border-radius:10px; overflow:hidden; box-shadow:0 10px 34px #1d225212; color:#171b3d; font:400 16px/1.65 "Inter",Arial,sans-serif; }
+.etl-email-header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 34px; border-bottom:3px solid #4545ff; }
+.etl-email-header img { width:158px; max-width:50%; }
+.etl-email-header span { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.09em; text-align:right; color:#666a7d; }
+.etl-email-body { padding:36px 42px; overflow-wrap:anywhere; }
+.etl-email-body h2 { font:600 clamp(30px,3.2vw,44px)/1.12 "Poppins",Arial,sans-serif; letter-spacing:-.035em; margin:16px 0 22px; color:#171b3d; }
+.etl-email-body p { margin:16px 0; }
+.etl-email-body .etl-eyebrow { font:700 11px/1.5 "Inter",Arial,sans-serif; letter-spacing:.09em; text-transform:uppercase; color:#414fc0; }
+.etl-email-body .etl-location { color:#70748a; font-size:11px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; margin:0 0 4px; }
+.etl-opportunities { border-top:1px solid #dedfeb; margin-top:25px; }
+.etl-opportunity { display:grid; grid-template-columns:25px minmax(0,1fr); gap:14px; border-bottom:1px solid #dedfeb; padding:20px 0; }
+.etl-number { color:#8c90a2; }
+.etl-opportunity h3 { margin:0 0 4px; font-size:19px; color:#171b3d; }
+.etl-email-body .etl-opportunity p:last-child { margin:6px 0 0; }
+.etl-topic { color:#414fc0; }
+.etl-cutoff { border-left:3px solid #ff8c20; padding-left:14px; }
+.etl-window { background:#f0f1ff; border-left:4px solid #4545ff; padding:20px; margin:28px 0; }
+.etl-window > span { display:block; font-size:11px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#414fc0; }
+.etl-window > strong { display:block; font:600 26px/1.3 "Poppins",Arial,sans-serif; letter-spacing:-.025em; margin-top:8px; }
+.etl-email-body .etl-window p { margin:8px 0 0; }
+.etl-next { border-top:1px solid #dedfeb; padding-top:20px; }
+.etl-email-body .etl-next p { margin:4px 0; }
+.etl-countdown { border-left:3px solid #ff8c20; padding-left:14px; }
+.etl-cta-wrap { text-align:center; margin:28px 0 16px; }
+.etl-cta { display:inline-block; padding:12px 24px; border-radius:5px; background:#4545ff; color:#fff; font:600 16px/1.5 "Inter",Arial,sans-serif; text-decoration:none; }
+.etl-cta:hover { background:#3034bc; }
+.etl-email-body .etl-note { font-size:13px; color:#666a7d; text-align:center; }
+.etl-email-footer { border-top:1px solid #dedfeb; background:#fbfbfd; padding:20px 26px; text-align:center; color:#666a7d; font-size:13px; }
+.etl-email-footer p { margin:4px 0; }
+@media(max-width:600px) {
+ .etl-stage { padding:16px 8px; }
+ .etl-email-header { padding:18px; }
+ .etl-email-body { padding:26px 20px; }
+ .etl-email-body h2 { font-size:32px; }
+ .etl-meta { padding:12px; }
+ .etl-meta > div { grid-template-columns:65px minmax(0,1fr); gap:8px; }
+ .etl-window { padding:16px; }
+ .etl-window > strong { font-size:23px; }
+ .etl-tabs { gap:6px; }
+ .etl-tabs button { flex:1 1 145px; text-align:left; }
+}

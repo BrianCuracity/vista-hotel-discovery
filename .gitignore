@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+generated-artifacts/
+/.cache/ms-playwright/
+!attached_assets/property-photos/
+!attached_assets/property-photos/*.webp

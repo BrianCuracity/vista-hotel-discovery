@@ -1,0 +1,19 @@
+# Discovered business rules
+- Each hotel topic creates one opportunity, with no publisher-topic ranking or strength labels.
+- The full deck cycles through hotels before returning to another topic from the same hotel. The prototype has no deck cap.
+- Topics are research prompts, not verified property claims or publication preferences.
+- Right swipe is a non-committal shortlist action, not acceptance or assignment.
+- A removed shortlist item stays removed for this session unless the publisher restarts.
+- Re-shortlisting is prevented after a card is decided; restart creates a new session.
+- Format signals record the latest choice for a pairing in the summary while preserving every event in the event log.
+- Deep dive openings and all decisions are logged with ISO timestamps.
+- Home returns to the creator workspace without clearing the in-memory review session; the creator can resume their current review path, map, topic chooser, shortlist, or deep dive.
+- The full deck, regional map, and topic chooser are three paths into the same opportunity set. Decided pairings do not appear again when changing paths; shortlists and format signals remain shared. The map lists every included hotel.
+- The creator homepage starts as Condé Nast Traveler in a fresh tab. The plain `/admin` preview utility can switch the publication for this tab; it is not access control.
+- Choosing a different preview publication or explicitly starting over clears the current review session only after confirmation. Starting over does not change the publication.
+- Real publication and property names are linked to public/official pages. Topics and format suggestions are prototype ideas, not verified publisher coverage or hotel claims.
+- Discovery content projects commit the whole project to an explicitly selected preview publisher, never reserve hotels, and never convert saved hotels to commitments.
+- Content lifecycle is Claimed → In progress → Finished (published). Expected delivery dates are date-only planned publication dates; lifecycle timestamps record local actions separately.
+- The claimed purpose remains immutable as unfinished plans change. Publication captures a separate final purpose, Other write-in, and final hotel selection.
+- Content claims, drafts, and lifecycle records are local to this browser, not authenticated ownership, cross-user coordination, or verified evidence of publication.
+- Opportunity cards use topic-matched images from the named property when verified; three cards use clearly labeled illustrations instead. Image sources are documented, but permission to publish property photos has not been established. Unverified press, asset inventories, events, and audience statistics are omitted; property source links are available for research.
